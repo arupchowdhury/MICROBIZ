@@ -1,0 +1,209 @@
+﻿@model TG.MODEL.Administration.Accounts.ChartOfAccountsModel
+@{
+    ViewBag.Title = "Edit Chart Of Accounts";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+<script src="~/assets/PageScript/Financial/ChartOfAccounts.js"></script>
+
+<style type="text/css">
+    .btn-sq-lg {
+        width: 100px !important;
+        height: 100px !important;
+    }
+
+    .btn-sq {
+        width: 80px !important;
+        height: 80px !important;
+        font-size: 12px;
+    }
+
+    .btn-sq-sm {
+        width: 50px !important;
+        height: 50px !important;
+        font-size: 10px;
+    }
+
+    .btn-sq-xs {
+        width: 25px !important;
+        height: 25px !important;
+        padding: 2px;
+    }
+
+    ol, ul {
+        padding: 0;
+        margin: 0px;
+    }
+</style>
+
+@using (Html.BeginForm(null, null, FormMethod.Post, new { id = "myForm" }))
+{
+    <div class="widget-header widget-header-blue widget-header-flat">
+        <h6 class="widget-title lighter">@ViewBag.Title</h6>
+    </div>
+    <div class="col-lg-3 col-md-3 col-sm-12" style="padding-left:8px;padding-right:8px">
+        @*<div class="widget-header widget-header-blue widget-header-flat">
+                <h6 class="widget-title lighter">User Information</h6>
+            </div>*@
+
+        <div class="widget-body">
+            <div class="widget-main">
+                <div id="fuelux-wizard-container" class="no-steps-container">
+                    <div class="step-content pos-rel">
+                        <div class="step-pane active" data-step="1">
+                            <div class="form-horizontal">
+                                <input type="hidden" id="rootacc" />
+                                @Html.HiddenFor(m => m.ParentCode)
+                                @Html.HiddenFor(m=>m.AccTypeCode)
+                                <div class="form-group">
+                                    <label for="inputWarning" class="col-lg-6 col-md-6 col-xs-12 col-sm-12 control-label no-padding-right">
+                                        <span class="span"> &nbsp</span>
+                                        @Html.LabelFor(m => m.TitelAcc)
+                                        @Html.RadioButtonFor(m => m.TitelAcc, true)
+                                    </label>
+
+                                    <label for="inputWarning" class="col-lg-6 col-md-6 col-xs-12 col-sm-12 control-label no-padding-right">
+                                        <span class="span"> &nbsp</span>
+                                        @Html.LabelFor(m => m.ActiveAcc)
+                                        @Html.RadioButtonFor(m => m.ActiveAcc, true)
+                                    </label>
+
+                                </div>
+
+
+                                <div class="form-group">
+                                    <label for="inputWarning" class="col-lg-12 col-md-12 col-xs-12 col-sm-12 control-label no-padding-right">
+                                        <span class="span"> &nbsp</span>
+                                        @Html.LabelFor(m => m.AccountCode)
+                                    </label>
+
+                                    <div class="col-lg-12 col-md-12 col-xs-12 col-sm-12">
+                                        <span class="block input-icon input-icon-right">
+                                            @Html.TextBoxFor(m => m.AccountCode, new { @class = "width-100 form-control", required = "required" })
+                                        </span>
+                                    </div>
+
+                                </div>
+
+
+                                <div class="form-group">
+                                    <label for="inputWarning" class="col-lg-12 col-md-12 col-xs-12 col-sm-12 control-label no-padding-right">
+                                        <span class="span"> &nbsp</span>
+                                        @Html.LabelFor(m => m.AccountName)
+                                    </label>
+
+                                    <div class="col-lg-12 col-md-12 col-xs-12 col-sm-12">
+                                        <span class="block input-icon input-icon-right">
+                                            @Html.TextBoxFor(m => m.AccountName, new { @class = "width-100 form-control", required = "required" })
+                                        </span>
+                                    </div>
+
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="inputWarning" class="col-lg-12 col-md-12 col-xs-12 col-sm-12 control-label no-padding-right">
+                                        <span class="span"> &nbsp</span>
+                                        @Html.LabelFor(m => m.Lavel)
+                                    </label>
+
+                                    <div class="col-lg-12 col-md-12 col-xs-12 col-sm-12">
+                                        <span class="block input-icon input-icon-right">
+                                            @Html.TextBoxFor(m => m.Lavel, new { @class = "width-100 form-control", required = "required", @data_readonly = "true" })
+                                        </span>
+                                    </div>
+
+                                </div>
+
+
+                                <div class="form-group">
+                                    <label for="inputWarning" class="col-lg-12 col-md-12 col-xs-12 col-sm-12 control-label no-padding-right">
+                                        <span class="span"> &nbsp</span>
+                                        @Html.LabelFor(m => m.Description)
+                                    </label>
+
+                                    <div class="col-lg-12 col-md-12 col-xs-12 col-sm-12">
+                                        <span class="block input-icon input-icon-right">
+                                            @Html.TextBoxFor(m => m.Description, new { @class = "width-100 form-control", })
+                                        </span>
+                                    </div>
+
+                                </div>
+
+
+                                <div class="form-group" style="margin-top:5%">
+                                    <div class="col-lg-12 col-md-12 col-xs-12 col-sm-12">
+                                        <button class="btn btn-primary btn-next col-lg-5 col-md-5 col-xs-5 col-sm-5 " type="button" id="same" onclick="fsame()">
+                                            Add same lavel
+                                        </button>
+                                        <button class="btn btn-primary btn-next col-lg-5 col-md-5 col-xs-5 col-sm-5 " type="button" id="lower" onclick="flower()" style="float:right">
+                                            Add lower lavel
+                                        </button>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div><!-- /.widget-main -->
+        </div><!-- /.widget-body         widget-box            -->
+    </div>
+
+
+    <div class="" style="margin-left:0px;max-height:100px;border-top:solid thin #ccc;bottom:0;width:100%;position:fixed;z-index:900;padding:2px 0 2px 1px">
+
+        <button class="btn btn-primary btn-next" type="button" id="new" onclick="fNew()">
+            <i class="ace-icon fa fa-plus" aria-hidden="true"></i>
+            New
+        </button>
+        <button class="btn btn-primary btn-next" type="button" id="search">
+            <i class="ace-icon fa fa-search" aria-hidden="true"></i>
+            Search
+        </button>
+        <button class="btn btn-primary btn-next" type="submit" id="save">
+            <i class="ace-icon fa fa-floppy-o" aria-hidden="true"></i>
+            Save
+        </button>
+
+        <button class="btn btn-primary btn-next" type="button" data-last="Finish" id="delete" onclick="fDelete()">
+            <i class="ace-icon fa fa-trash-o"></i>
+            Delete
+        </button>
+
+
+    </div>
+}
+
+
+<div class="col-lg-8 col-md-8 col-sm-12" style="margin-left: 0%;height: 100%; margin-top:1%;border:dotted thin gray">
+    @*<div class="widget-body">
+        <div class="widget-main">
+            <div id="fuelux-wizard-container" class="no-steps-container">
+                <div class="step-content pos-rel">*@
+    <div class="step-pane active" data-step="1" style="float:left;border-color:white" id="accountlist">
+
+
+
+    </div>
+    @*</div>
+                </div>
+            </div>
+        </div>*@
+</div>
+
+<div class="col-lg-1 col-md-1 col-sm-12" style="margin-left: 0%; height: 100%;margin-top:1%;">
+    @*<div class="widget-body">
+        <div class="widget-main">
+            <div id="fuelux-wizard-container" class="no-steps-container">
+                <div class="step-content pos-rel">*@
+    <div class="step-pane active" data-step="1" style="border-color:white;" id="rootaccountlist">
+
+
+
+    </div>
+    @*</div>
+                </div>
+            </div>
+        </div>*@
+</div>
+<hr />
+

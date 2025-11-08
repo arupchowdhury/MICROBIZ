@@ -1,0 +1,514 @@
+﻿@model TG.MODEL.Inventory.ItemmasterMODEL
+@{
+    ViewBag.Title = "::Item Masterdata::";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+@*<link href="~/assets/Tabber/easytabs.css" rel="stylesheet" />*@
+<link href="~/assets/CustomCSS/CSS1.css" rel="stylesheet" />
+<link href="~/assets/CustomCSS/JQCSS1.css" rel="stylesheet" />
+
+@*<script src="~/assets/Tabber/jquery.easytabs.min.js"></script>*@
+<script src="~/assets/PageScript/Inventory/Itemmasterdata.js"></script>
+<script src="~/assets/PageScript/CommonScript/JQGCommon.js"></script>
+
+<div class="widget-header widget-header-blue widget-header-flat">
+    <h6 class="widget-title lighter">@ViewBag.Title</h6>
+</div>
+<div class="col-lg-6 col-md-6 col-sm-12">
+    <div class="widget-body">
+        <div class="widget-main">
+            <div id="fuelux-wizard-container" class="no-steps-container">
+                <div class="step-content pos-rel">
+                    <div class="step-pane active" data-step="1" style="min-height:100px">
+
+                        <div class="form-horizontal">
+
+                            @Html.AntiForgeryToken()
+                            @Html.ValidationSummary(true)
+                            <div class="form-group">
+                                <label for="inputWarning" class="col-lg-4 col-md-4 col-xs-12 col-sm-12 control-label no-padding-right">
+                                    @Html.LabelFor(m => m.Itemcode)
+
+                                </label>
+                                <div class="col-lg-8 col-md-8 col-xs-12 col-sm-12">
+                                    <div class="input-group">
+                                        @Html.TextBoxFor(m => m.Itemcode, new { @class = "width-100", required = "required" })
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="inputError" class="col-lg-4 col-md-4 col-xs-12 col-sm-12 control-label no-padding-right">
+                                    @Html.LabelFor(m => m.Itemname)
+                                </label>
+
+                                <div class="col-lg-8 col-md-8 col-xs-12 col-sm-12">
+                                    <span class="block input-icon input-icon-right">
+                                        @Html.TextBoxFor(m => m.Itemname, new { @class = "width-100", required = "required" })
+                                    </span>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="inputError2" class="col-lg-4 col-md-4 col-xs-12 col-sm-12 control-label no-padding-right">
+                                    @Html.LabelFor(m => m.Forignname)
+                                </label>
+
+                                <div class="col-lg-8 col-md-8 col-xs-12 col-sm-12">
+                                    <span class="block input-icon input-icon-right">
+                                        @Html.TextBoxFor(m => m.Forignname, new { @class = "width-100", @readonly = "true" })
+                                    </span>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="inputSuccess" class="col-lg-4 col-md-4 col-xs-12 col-sm-12 control-label no-padding-right">
+                                    @Html.LabelFor(m => m.Itemtypeid)
+                                </label>
+
+                                <div class="col-lg-8 col-md-8 col-xs-12 col-sm-12">
+                                    <span class="block input-icon input-icon-right">
+                                        @*@Html.TextBoxFor(m => m.Itemtypeid, new { @class = "width-100", required = "required", title = "EmployeeName" })*@
+                                        @Html.DropDownListFor(m => m.Itemtypeid, (List<SelectListItem>)ViewBag.ItemType, new { @class = "width-100 chosen-select form-control", required = "required", title = "Item Type" })
+                                    </span>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="inputInfo" class="col-lg-4 col-md-4 col-xs-12 col-sm-12 control-label no-padding-right">
+                                    @Html.LabelFor(m => m.Itemgroupid)
+                                </label>
+
+                                <div class="col-lg-8 col-md-8 col-xs-12 col-sm-12">
+                                    <span class="block input-icon input-icon-right">
+                                        @*@Html.TextBoxFor(m => m.Itemgroupid, new { @class = "width-100", @readonly = "true" })*@
+                                        @Html.DropDownListFor(m => m.Itemgroupid, (List<SelectListItem>)ViewBag.ItmG, new { @class = "width-100 chosen-select form-control", required = "required", title = "Item Group" })
+                                    </span>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="inputError2" class="col-lg-4 col-md-4 col-xs-12 col-sm-12 control-label no-padding-right">
+                                    @Html.LabelFor(m => m.Itemdescription)
+                                </label>
+
+                                <div class="col-lg-8 col-md-8 col-xs-12 col-sm-12">
+                                    <span class="block input-icon input-icon-right">
+                                        @Html.TextBoxFor(m => m.Itemdescription, new { @class = "width-100", @readonly = "true" })
+                                    </span>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="inputError2" class="col-lg-4 col-md-4 col-xs-12 col-sm-12 control-label no-padding-right">
+                                    @Html.LabelFor(m => m.Unitprice)
+                                </label>
+
+                                <div class="col-lg-4 col-md-4 col-xs-12 col-sm-4">
+                                    <div class="input-group">
+                                        @Html.TextBoxFor(m => m.Unitprice, new { @class = "width-100", required = "required" })
+                                    </div>
+                                </div>
+                                <label for="inputError2" class="col-lg-2 col-md-2 col-xs-12 col-sm-2 control-label no-padding-right">
+                                    @Html.LabelFor(m => m.Currency)
+                                </label>
+                                <div class="col-lg-2 col-md-2 col-xs-12 col-sm-2">
+                                    <div class="input-group">
+                                        @Html.TextBoxFor(m => m.Currency, new { @class = "width-100", required = "required" })
+                                    </div>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+
+                    </div>
+                </div>
+            </div>
+
+
+        </div><!-- /.widget-main -->
+    </div><!-- /.widget-body         widget-box            -->
+</div>
+
+
+<div class="col-lg-6 col-md-6 col-sm-12">
+    <div class="widget-body">
+        <div class="widget-main">
+            <div id="fuelux-wizard-container" class="no-steps-container">
+                <div class="step-content pos-rel">
+                    <div class="step-pane active" data-step="1" style="min-height:100px">
+
+                        <div class="form-horizontal">
+                            <div class="form-group">
+                                <div class="col-xs-12 col-sm-6 col-lg-offset-6 col-md-offset-4">
+                                    <label>
+                                        @Html.CheckBoxFor(m => m.Purchaseitem)
+                                        <span class="lbl"> @Html.LabelFor(m => m.Purchaseitem)</span>
+                                    </label>
+                                </div>
+                                <div class="col-xs-12 col-sm-6 col-lg-offset-6 col-md-offset-4">
+                                    <label>
+
+                                        @Html.CheckBoxFor(m => m.Inventoryitem)
+
+                                        <span class="lbl"> @Html.LabelFor(m => m.Inventoryitem)</span>
+                                    </label>
+                                </div>
+
+                                <div class="col-xs-12 col-sm-6 col-lg-offset-6 col-md-offset-4">
+                                    <label>
+
+                                        @Html.CheckBoxFor(m => m.Salesitem)
+
+                                        <span class="lbl"> @Html.LabelFor(m => m.Salesitem)</span>
+                                    </label>
+                                </div>
+                            </div>
+
+                        </div>
+
+
+
+                    </div>
+                </div>
+            </div>
+
+
+        </div><!-- /.widget-main -->
+    </div><!-- /.widget-body         widget-box            -->
+</div>
+
+<div class="">
+    <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+        <div class="panel panel-default panel-fade" style="min-height:200px">
+            <div class="panel-heading">
+
+                <span class="panel-title">
+                    <ul class="nav nav-tabs ul">
+                        <li class="active"><a href="#general" data-toggle="tab"><i class="glyphicon glyphicon-print"></i> General</a></li>
+                        <li><a href="#purchase" data-toggle="tab"><i class="glyphicon glyphicon-send"></i> Purchase Data</a></li>
+                        <li><a href="#sales" data-toggle="tab"><i class="glyphicon glyphicon-list"></i> Sales Data</a></li>
+                        <li><a href="#inventory" data-toggle="tab"><i class="glyphicon glyphicon-list"></i> Inventory</a></li>
+                    </ul>
+
+                </span>
+            </div>
+            <div class="clearfix"></div>
+            <div class="panel-body">
+                <div class="tab-content">
+
+                    <div class="tab-pane fade in active" id="general">
+
+                        <div class="col-lg-6 col-md-6 col-sm-6 cpl-xs-12">
+                            <div class="form-horizontal">
+                                <div class="form-group">
+                                    <label for="inputError2" class="col-lg-4 col-md-4 col-xs-12 col-sm-12 control-label no-padding-right">
+                                        @Html.LabelFor(m => m.Manageitemby)
+                                    </label>
+
+                                    <div class="col-lg-8 col-md-8 col-xs-12 col-sm-12">
+                                        <div class="input-group">
+                                            @Html.TextBoxFor(m => m.Manageitemby, new { @class = "width-100", required = "required" })
+                                        </div>
+                                    </div>
+
+                                </div>
+                                </div>
+                            </div>
+                        
+                        
+                    </div>
+
+                    <div class="tab-pane fade" id="purchase">
+                        <div class="col-lg-6 col-md-6 col-sm-6 cpl-xs-12">
+                            <div class="form-horizontal">
+                                <div class="form-group">
+                                    <label for="inputError2" class="col-lg-4 col-md-4 col-xs-12 col-sm-12 control-label no-padding-right">
+                                        @Html.LabelFor(m => m.PPacksize)
+                                    </label>
+
+                                    <div class="col-lg-8 col-md-8 col-xs-12 col-sm-12">
+                                        <div class="input-group">
+                                            @Html.TextBoxFor(m => m.PPacksize, new { @class = "width-100", required = "required" })
+                                        </div>
+                                    </div>
+
+                                </div>
+                                <div class="form-group">
+                                    <label for="inputError2" class="col-lg-4 col-md-4 col-xs-12 col-sm-12 control-label no-padding-right">
+                                        @Html.LabelFor(m => m.PUnitofmeasur)
+                                    </label>
+
+                                    <div class="col-lg-8 col-md-8 col-xs-12 col-sm-12">
+                                        <div class="input-group">
+                                            @Html.TextBoxFor(m => m.PUnitofmeasur, new { @class = "width-100", required = "required" })
+                                        </div>
+                                    </div>
+
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="inputError2" class="col-lg-4 col-md-4 col-xs-12 col-sm-12 control-label no-padding-right">
+                                        @Html.LabelFor(m => m.PUnitweight)
+                                    </label>
+
+                                    <div class="col-lg-8 col-md-8 col-xs-12 col-sm-12">
+                                        <div class="input-group">
+                                            @Html.TextBoxFor(m => m.PUnitweight, new { @class = "width-100", required = "required" })
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <div class="col-lg-6 col-md-6 col-sm-6 cpl-xs-12">
+                            <div class="form-horizontal">
+                                <div class="form-group">
+                                    <label for="inputError2" class="col-lg-4 col-md-4 col-xs-12 col-sm-12 control-label no-padding-right">
+                                        @Html.LabelFor(m => m.PHeight)
+                                    </label>
+
+                                    <div class="col-lg-8 col-md-8 col-xs-12 col-sm-12">
+                                        <div class="input-group">
+                                            @Html.TextBoxFor(m => m.PHeight, new { @class = "width-100", required = "required" })
+                                        </div>
+                                    </div>
+
+                                </div>
+                                <div class="form-group">
+                                    <label for="inputError2" class="col-lg-4 col-md-4 col-xs-12 col-sm-12 control-label no-padding-right">
+                                        @Html.LabelFor(m => m.PLengths)
+                                    </label>
+
+                                    <div class="col-lg-8 col-md-8 col-xs-12 col-sm-12">
+                                        <div class="input-group">
+                                            @Html.TextBoxFor(m => m.PLengths, new { @class = "width-100", required = "required" })
+                                        </div>
+                                    </div>
+
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="inputError2" class="col-lg-4 col-md-4 col-xs-12 col-sm-12 control-label no-padding-right">
+                                        @Html.LabelFor(m => m.PWidth)
+                                    </label>
+
+                                    <div class="col-lg-8 col-md-8 col-xs-12 col-sm-12">
+                                        <div class="input-group">
+                                            @Html.TextBoxFor(m => m.PWidth, new { @class = "width-100", required = "required" })
+                                        </div>
+                                    </div>
+
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="inputError2" class="col-lg-4 col-md-4 col-xs-12 col-sm-12 control-label no-padding-right">
+                                        @Html.LabelFor(m => m.PVolume)
+                                    </label>
+
+                                    <div class="col-lg-8 col-md-8 col-xs-12 col-sm-12">
+                                        <div class="input-group">
+                                            @Html.TextBoxFor(m => m.PVolume, new { @class = "width-100", required = "required" })
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                        
+                    </div>
+
+                    <div class="tab-pane fade" id="sales">
+                        <div class="col-lg-6 col-md-6 col-sm-6 cpl-xs-12">
+                            <div class="form-horizontal">
+                                <div class="form-group">
+                                    <label for="inputError2" class="col-lg-4 col-md-4 col-xs-12 col-sm-12 control-label no-padding-right">
+                                        @Html.LabelFor(m => m.SPacksize)
+                                    </label>
+
+                                    <div class="col-lg-8 col-md-8 col-xs-12 col-sm-12">
+                                        <div class="input-group">
+                                            @Html.TextBoxFor(m => m.SPacksize, new { @class = "width-100", required = "required" })
+                                        </div>
+                                    </div>
+
+                                </div>
+                                <div class="form-group">
+                                    <label for="inputError2" class="col-lg-4 col-md-4 col-xs-12 col-sm-12 control-label no-padding-right">
+                                        @Html.LabelFor(m => m.SUnitofmeasur)
+                                    </label>
+
+                                    <div class="col-lg-8 col-md-8 col-xs-12 col-sm-12">
+                                        <div class="input-group">
+                                            @Html.TextBoxFor(m => m.SUnitofmeasur, new { @class = "width-100", required = "required" })
+                                        </div>
+                                    </div>
+
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="inputError2" class="col-lg-4 col-md-4 col-xs-12 col-sm-12 control-label no-padding-right">
+                                        @Html.LabelFor(m => m.SUnitweight)
+                                    </label>
+
+                                    <div class="col-lg-8 col-md-8 col-xs-12 col-sm-12">
+                                        <div class="input-group">
+                                            @Html.TextBoxFor(m => m.SUnitweight, new { @class = "width-100", required = "required" })
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-6 col-md-6 col-sm-6 cpl-xs-12">
+                            <div class="form-horizontal">
+                                <div class="form-group">
+                                    <label for="inputError2" class="col-lg-4 col-md-4 col-xs-12 col-sm-12 control-label no-padding-right">
+                                        @Html.LabelFor(m => m.SHeight)
+                                    </label>
+
+                                    <div class="col-lg-8 col-md-8 col-xs-12 col-sm-12">
+                                        <div class="input-group">
+                                            @Html.TextBoxFor(m => m.SHeight, new { @class = "width-100", required = "required" })
+                                        </div>
+                                    </div>
+
+                                </div>
+                                <div class="form-group">
+                                    <label for="inputError2" class="col-lg-4 col-md-4 col-xs-12 col-sm-12 control-label no-padding-right">
+                                        @Html.LabelFor(m => m.SLengths)
+                                    </label>
+
+                                    <div class="col-lg-8 col-md-8 col-xs-12 col-sm-12">
+                                        <div class="input-group">
+                                            @Html.TextBoxFor(m => m.SLengths, new { @class = "width-100", required = "required" })
+                                        </div>
+                                    </div>
+
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="inputError2" class="col-lg-4 col-md-4 col-xs-12 col-sm-12 control-label no-padding-right">
+                                        @Html.LabelFor(m => m.SWidth)
+                                    </label>
+
+                                    <div class="col-lg-8 col-md-8 col-xs-12 col-sm-12">
+                                        <div class="input-group">
+                                            @Html.TextBoxFor(m => m.SWidth, new { @class = "width-100", required = "required" })
+                                        </div>
+                                    </div>
+
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="inputError2" class="col-lg-4 col-md-4 col-xs-12 col-sm-12 control-label no-padding-right">
+                                        @Html.LabelFor(m => m.SVolume)
+                                    </label>
+
+                                    <div class="col-lg-8 col-md-8 col-xs-12 col-sm-12">
+                                        <div class="input-group">
+                                            @Html.TextBoxFor(m => m.SVolume, new { @class = "width-100", required = "required" })
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="tab-pane fade" id="inventory">
+                        
+                        <div class="col-lg-6 col-md-6 col-sm-6 cpl-xs-12">
+                            <div class="form-horizontal">
+                                <div class="form-group">
+                                    <label for="inputError2" class="col-lg-4 col-md-4 col-xs-12 col-sm-12 control-label no-padding-right">
+                                        @Html.LabelFor(m => m.IUnitofmeasure)
+                                    </label>
+
+                                    <div class="col-lg-8 col-md-8 col-xs-12 col-sm-12">
+                                        <div class="input-group">
+                                            @Html.TextBoxFor(m => m.IUnitofmeasure, new { @class = "width-100", required = "required" })
+                                        </div>
+                                    </div>
+
+                                </div>                                
+                                
+                            </div>
+                        </div>
+
+                        <div class="col-lg-6 col-md-6 col-sm-6 cpl-xs-12">
+                            <div class="form-horizontal">                                
+                                <div class="form-group">
+                                    <label for="inputError2" class="col-lg-4 col-md-4 col-xs-12 col-sm-12 control-label no-padding-right">
+                                        @Html.LabelFor(m => m.IUnitweight)
+                                    </label>
+
+                                    <div class="col-lg-8 col-md-8 col-xs-12 col-sm-12">
+                                        <div class="input-group">
+                                            @Html.TextBoxFor(m => m.IUnitweight, new { @class = "width-100", required = "required" })
+                                        </div>
+                                    </div>
+
+                                </div>
+
+                            </div>
+                        </div>
+                        
+                        <div class="col-lg-8 col-md-8 col-sm-12" style="margin-left: 0px; height: 100%;">
+                            <div class="widget-body">
+                                <div class="widget-main">
+                                    <div id="fuelux-wizard-container" class="no-steps-container">
+                                        <div class="step-content pos-rel">
+                                            <div class="step-pane active" data-step="1" style="" id="WH">
+
+                                                <table id="JQWH" style="width:100%"></table>
+                                                <div id="pager"></div>
+
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div><!-- /.widget-main -->
+                            </div><!-- /.widget-body widget-box -->
+                        </div>
+
+                    </div>
+
+
+                </div>
+            </div>
+        </div>
+
+        
+
+    </div>
+</div>
+
+<div class="" style="margin-left:0px;max-height:100px;border-top:solid thin #ccc;bottom:0;width:100%;position:fixed;z-index:900;padding:2px 0 2px 1px">
+
+    <button class="btn btn-primary btn-next" type="button" id="new" onclick="fNew()">
+        <i class="ace-icon fa fa-refresh" aria-hidden="true"></i>
+        New
+    </button>
+    <button class="btn btn-info btn-next" type="button" id="search">
+        <i class="ace-icon fa fa-search" aria-hidden="true"></i>
+        Search
+    </button>
+    <button class="btn btn-success btn-next" type="submit" id="save">
+        <i class="ace-icon fa fa-floppy-o" aria-hidden="true"></i>
+        Save
+    </button>
+
+    <button class="btn btn-danger btn-next" type="button" data-last="Finish" id="delete" onclick="fDelete()">
+        <i class="ace-icon fa fa-trash-o"></i>
+        Delete
+    </button>
+
+
+</div>

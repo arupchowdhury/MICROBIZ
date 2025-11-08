@@ -1,0 +1,235 @@
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\csc.exe
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\csc.exe.config
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\csc.rsp
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\csi.exe
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\csi.rsp
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\Microsoft.CodeAnalysis.dll
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\Microsoft.CSharp.Core.targets
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\Microsoft.VisualBasic.Core.targets
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\System.AppContext.dll
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\System.Collections.Immutable.dll
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\System.Diagnostics.StackTrace.dll
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\System.IO.FileSystem.dll
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\System.IO.FileSystem.Primitives.dll
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\System.Reflection.Metadata.dll
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\vbc.exe
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\vbc.exe.config
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\vbc.rsp
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\VBCSCompiler.exe
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\VBCSCompiler.exe.config
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\TG.MICROBIZ.WEB.dll.config
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\TG.MICROBIZ.WEB.dll
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\TG.MICROBIZ.WEB.pdb
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\Microsoft.Web.Infrastructure.dll
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\System.Web.Helpers.dll
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\System.Web.Mvc.dll
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\System.Web.Razor.dll
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\System.Web.Webpages.Deployment.dll
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\System.Web.Webpages.dll
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\System.Web.Webpages.Razor.dll
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\System.Web.Razor.xml
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\System.Web.Webpages.xml
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\System.Web.Webpages.Deployment.xml
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\System.Web.Webpages.Razor.xml
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\System.Web.Helpers.xml
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\System.Web.Mvc.xml
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\obj\Debug\TG.MICROBIZ.WEB.csprojResolveAssemblyReference.cache
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\obj\Debug\TG.MICROBIZ.WEB.dll
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\obj\Debug\TG.MICROBIZ.WEB.pdb
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\TG.MANAGER.dll
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\TG.MODEL.dll
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\BGW.DAL.dll
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\TG.MANAGER.pdb
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\TG.MODEL.pdb
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\BGW.DAL.pdb
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\csc.exe
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\csc.exe.config
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\csc.rsp
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\csi.exe
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\csi.rsp
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\Microsoft.CodeAnalysis.dll
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\Microsoft.CSharp.Core.targets
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\Microsoft.VisualBasic.Core.targets
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\System.AppContext.dll
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\System.Collections.Immutable.dll
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\System.Diagnostics.StackTrace.dll
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\System.IO.FileSystem.dll
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\System.IO.FileSystem.Primitives.dll
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\System.Reflection.Metadata.dll
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\vbc.exe
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\vbc.exe.config
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\vbc.rsp
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\VBCSCompiler.exe
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\VBCSCompiler.exe.config
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\TG.MICROBIZ.WEB.dll.config
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\TG.MICROBIZ.WEB.dll
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\TG.MICROBIZ.WEB.pdb
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\BGW.DAL.dll
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\Microsoft.ReportViewer.WebForms.dll
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\Microsoft.Web.Infrastructure.dll
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\Newtonsoft.Json.dll
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\System.Web.Helpers.dll
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\System.Web.Http.dll
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\System.Web.Mvc.dll
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\System.Web.Razor.dll
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\System.Web.Webpages.Deployment.dll
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\System.Web.Webpages.dll
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\System.Web.Webpages.Razor.dll
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\TG.MANAGER.dll
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\TG.MODEL.dll
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\System.Net.Http.Formatting.dll
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\Microsoft.SqlServer.Types.dll
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\BGW.DAL.pdb
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\TG.MANAGER.pdb
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\TG.MODEL.pdb
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\Newtonsoft.Json.xml
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\System.Web.Http.xml
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\System.Web.Razor.xml
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\System.Web.Webpages.xml
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\System.Web.Webpages.Deployment.xml
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\System.Web.Webpages.Razor.xml
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\System.Web.Helpers.xml
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\System.Web.Mvc.xml
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\System.Net.Http.Formatting.xml
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\obj\Debug\TG.MICROBIZ.WEB.csprojAssemblyReference.cache
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\obj\Debug\TG.MICROBIZ.WEB.csproj.CoreCompileInputs.cache
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\obj\Debug\TG.MICROBIZ.WEB.csproj.CopyComplete
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\obj\Debug\TG.MICROBIZ.WEB.dll
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MICROBIZ.WEB\obj\Debug\TG.MICROBIZ.WEB.pdb
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\csc.exe
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\csc.exe.config
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\csc.rsp
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\csi.exe
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\csi.rsp
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\Microsoft.CodeAnalysis.dll
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\Microsoft.CSharp.Core.targets
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\Microsoft.VisualBasic.Core.targets
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\System.AppContext.dll
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\System.Collections.Immutable.dll
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\System.Diagnostics.StackTrace.dll
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\System.IO.FileSystem.dll
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\System.IO.FileSystem.Primitives.dll
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\System.Reflection.Metadata.dll
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\vbc.exe
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\vbc.exe.config
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\vbc.rsp
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\VBCSCompiler.exe
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\VBCSCompiler.exe.config
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\TG.MICROBIZ.WEB.dll.config
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\TG.MICROBIZ.WEB.dll
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\TG.MICROBIZ.WEB.pdb
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\BGW.DAL.dll
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\Microsoft.ReportViewer.WebForms.dll
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\Microsoft.Web.Infrastructure.dll
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\Newtonsoft.Json.dll
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\System.Web.Helpers.dll
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\System.Web.Http.dll
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\System.Web.Mvc.dll
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\System.Web.Razor.dll
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\System.Web.Webpages.Deployment.dll
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\System.Web.Webpages.dll
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\System.Web.Webpages.Razor.dll
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\TG.MANAGER.dll
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\TG.MODEL.dll
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\Microsoft.ReportViewer.Common.dll
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\System.Net.Http.Formatting.dll
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\BGW.DAL.pdb
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\TG.MANAGER.pdb
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\TG.MODEL.pdb
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\Microsoft.ReportViewer.WebForms.xml
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\System.Web.Http.xml
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\System.Web.Razor.xml
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\System.Web.Webpages.xml
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\System.Web.Webpages.Deployment.xml
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\System.Web.Webpages.Razor.xml
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\System.Web.Helpers.xml
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\System.Web.Mvc.xml
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\System.Net.Http.Formatting.xml
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\obj\Debug\TG.MICROBIZ.WEB.csprojAssemblyReference.cache
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\obj\Debug\TG.MICROBIZ.WEB.csproj.CoreCompileInputs.cache
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\obj\Debug\TG.MICROBIZ.WEB.csproj.CopyComplete
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\obj\Debug\TG.MICROBIZ.WEB.dll
+F:\Microbusiness\TG.MICROBIZ\TG.MICROBIZ.WEB\obj\Debug\TG.MICROBIZ.WEB.pdb
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\csc.exe
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\csc.exe.config
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\csc.rsp
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\csi.exe
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\csi.rsp
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\System.AppContext.dll
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\System.Collections.Immutable.dll
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\System.IO.FileSystem.dll
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\System.Reflection.Metadata.dll
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\vbc.exe
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\vbc.exe.config
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\vbc.rsp
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\VBCSCompiler.exe
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\roslyn\VBCSCompiler.exe.config
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\TG.MICROBIZ.WEB.dll.config
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\TG.MICROBIZ.WEB.dll
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\TG.MICROBIZ.WEB.pdb
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\BGW.DAL.dll
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\Microsoft.Web.Infrastructure.dll
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\Newtonsoft.Json.dll
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\System.Web.Helpers.dll
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\System.Web.Mvc.dll
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\System.Web.Razor.dll
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\System.Web.Webpages.Deployment.dll
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\System.Web.Webpages.dll
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\System.Web.Webpages.Razor.dll
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\TG.MANAGER.dll
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\TG.MODEL.dll
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\BGW.DAL.pdb
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\TG.MANAGER.pdb
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\TG.MODEL.pdb
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\System.Web.Razor.xml
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\System.Web.Webpages.xml
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\System.Web.Webpages.Deployment.xml
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\System.Web.Webpages.Razor.xml
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\System.Web.Helpers.xml
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MICROBIZ.WEB\bin\System.Web.Mvc.xml
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MICROBIZ.WEB\obj\Debug\TG.MICROBIZ.WEB.csprojAssemblyReference.cache
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MICROBIZ.WEB\obj\Debug\TG.MICROBIZ.WEB.csproj.CoreCompileInputs.cache
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MICROBIZ.WEB\obj\Debug\TG.MICROBIZ.WEB.csproj.CopyComplete
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MICROBIZ.WEB\obj\Debug\TG.MICROBIZ.WEB.dll
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MICROBIZ.WEB\obj\Debug\TG.MICROBIZ.WEB.pdb

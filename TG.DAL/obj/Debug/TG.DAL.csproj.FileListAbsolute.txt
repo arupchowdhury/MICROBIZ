@@ -1,0 +1,74 @@
+E:\Tri-Geek\BGW.DAL\BGW.DAL\bin\Debug\BGW.DAL.dll
+E:\Tri-Geek\BGW.DAL\BGW.DAL\bin\Debug\BGW.DAL.pdb
+E:\Tri-Geek\BGW.DAL\BGW.DAL\bin\Debug\System.Web.Mvc.dll
+E:\Tri-Geek\BGW.DAL\BGW.DAL\obj\Debug\BGW.DAL.dll
+E:\Tri-Geek\BGW.DAL\BGW.DAL\obj\Debug\BGW.DAL.pdb
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.DAL\bin\Debug\BGW.DAL.dll
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.DAL\bin\Debug\BGW.DAL.pdb
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.DAL\bin\Debug\System.Web.Mvc.dll
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.DAL\bin\Debug\System.Web.Razor.dll
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.DAL\bin\Debug\System.Web.WebPages.Razor.dll
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.DAL\bin\Debug\System.Web.WebPages.dll
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.DAL\bin\Debug\Microsoft.Web.Infrastructure.dll
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.DAL\bin\Debug\System.Web.WebPages.Deployment.dll
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.DAL\bin\Debug\System.Web.Mvc.xml
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.DAL\bin\Debug\System.Web.Razor.xml
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.DAL\bin\Debug\System.Web.WebPages.Razor.xml
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.DAL\bin\Debug\System.Web.WebPages.xml
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.DAL\bin\Debug\System.Web.WebPages.Deployment.xml
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.DAL\obj\Debug\BGW.DAL.dll
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.DAL\obj\Debug\BGW.DAL.pdb
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.DAL\obj\Debug\TG.DAL.csprojResolveAssemblyReference.cache
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.DAL\bin\Debug\BGW.DAL.dll
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.DAL\bin\Debug\BGW.DAL.pdb
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.DAL\bin\Debug\System.Web.Mvc.dll
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.DAL\bin\Debug\System.Web.Razor.dll
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.DAL\bin\Debug\System.Web.WebPages.Razor.dll
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.DAL\bin\Debug\System.Web.WebPages.dll
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.DAL\bin\Debug\Microsoft.Web.Infrastructure.dll
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.DAL\bin\Debug\System.Web.WebPages.Deployment.dll
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.DAL\bin\Debug\System.Web.Mvc.xml
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.DAL\bin\Debug\System.Web.Razor.xml
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.DAL\bin\Debug\System.Web.WebPages.Razor.xml
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.DAL\bin\Debug\System.Web.WebPages.xml
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.DAL\bin\Debug\System.Web.WebPages.Deployment.xml
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.DAL\obj\Debug\TG.DAL.csprojAssemblyReference.cache
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.DAL\obj\Debug\TG.DAL.csproj.CoreCompileInputs.cache
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.DAL\obj\Debug\TG.DAL.csproj.CopyComplete
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.DAL\obj\Debug\BGW.DAL.dll
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.DAL\obj\Debug\BGW.DAL.pdb
+F:\Microbusiness\TG.MICROBIZ\TG.DAL\bin\Debug\BGW.DAL.dll
+F:\Microbusiness\TG.MICROBIZ\TG.DAL\bin\Debug\BGW.DAL.pdb
+F:\Microbusiness\TG.MICROBIZ\TG.DAL\bin\Debug\System.Web.Mvc.dll
+F:\Microbusiness\TG.MICROBIZ\TG.DAL\bin\Debug\System.Web.Razor.dll
+F:\Microbusiness\TG.MICROBIZ\TG.DAL\bin\Debug\System.Web.WebPages.Razor.dll
+F:\Microbusiness\TG.MICROBIZ\TG.DAL\bin\Debug\System.Web.WebPages.dll
+F:\Microbusiness\TG.MICROBIZ\TG.DAL\bin\Debug\Microsoft.Web.Infrastructure.dll
+F:\Microbusiness\TG.MICROBIZ\TG.DAL\bin\Debug\System.Web.WebPages.Deployment.dll
+F:\Microbusiness\TG.MICROBIZ\TG.DAL\bin\Debug\System.Web.Mvc.xml
+F:\Microbusiness\TG.MICROBIZ\TG.DAL\bin\Debug\System.Web.Razor.xml
+F:\Microbusiness\TG.MICROBIZ\TG.DAL\bin\Debug\System.Web.WebPages.Razor.xml
+F:\Microbusiness\TG.MICROBIZ\TG.DAL\bin\Debug\System.Web.WebPages.xml
+F:\Microbusiness\TG.MICROBIZ\TG.DAL\bin\Debug\System.Web.WebPages.Deployment.xml
+F:\Microbusiness\TG.MICROBIZ\TG.DAL\obj\Debug\TG.DAL.csprojAssemblyReference.cache
+F:\Microbusiness\TG.MICROBIZ\TG.DAL\obj\Debug\TG.DAL.csproj.CoreCompileInputs.cache
+F:\Microbusiness\TG.MICROBIZ\TG.DAL\obj\Debug\TG.DAL.csproj.CopyComplete
+F:\Microbusiness\TG.MICROBIZ\TG.DAL\obj\Debug\BGW.DAL.dll
+F:\Microbusiness\TG.MICROBIZ\TG.DAL\obj\Debug\BGW.DAL.pdb
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.DAL\bin\Debug\BGW.DAL.dll
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.DAL\bin\Debug\BGW.DAL.pdb
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.DAL\bin\Debug\System.Web.Mvc.dll
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.DAL\bin\Debug\System.Web.Razor.dll
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.DAL\bin\Debug\System.Web.WebPages.Razor.dll
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.DAL\bin\Debug\System.Web.WebPages.dll
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.DAL\bin\Debug\Microsoft.Web.Infrastructure.dll
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.DAL\bin\Debug\System.Web.WebPages.Deployment.dll
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.DAL\bin\Debug\System.Web.Mvc.xml
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.DAL\bin\Debug\System.Web.Razor.xml
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.DAL\bin\Debug\System.Web.WebPages.Razor.xml
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.DAL\bin\Debug\System.Web.WebPages.xml
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.DAL\bin\Debug\System.Web.WebPages.Deployment.xml
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.DAL\obj\Debug\TG.DAL.csproj.CoreCompileInputs.cache
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.DAL\obj\Debug\TG.DAL.csproj.CopyComplete
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.DAL\obj\Debug\BGW.DAL.dll
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.DAL\obj\Debug\BGW.DAL.pdb

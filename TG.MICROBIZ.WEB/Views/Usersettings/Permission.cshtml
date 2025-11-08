@@ -1,0 +1,78 @@
+﻿@model TG.MODEL.Administration.Security.UserinformationMODEL
+@{
+    ViewBag.Title = "Permission";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+<link href="~/assets/CustomCSS/CSS1.css" rel="stylesheet" />
+<script src="~/assets/PageScript/UserSettings/MenuPermission.js"></script>
+<script src="~/assets/PageScript/CommonScript/JQGCommon.js"></script>
+
+<div class="widget-header widget-header-blue widget-header-flat">
+    <h6 class="widget-title lighter">@ViewBag.Title</h6>
+</div>
+
+<input type="hidden" id="SystemId" name="SystemId" />
+
+<div class="col-lg-3 col-md-3 col-sm-12 col-xs-12" style="margin-left: 0px; height: 98%;">
+    <div class="widget-body">
+        <div class="widget-main">
+            <div id=" fuelux-wizard-container" class="no-steps-container">
+                <div class="step-content pos-rel">
+                    <div class="step-pane active" data-step="1" style="">
+
+                        <table id="JQUserInformation"></table>
+                        <div id="pager"></div>
+
+                    </div>
+                </div>
+            </div>
+        </div><!-- /.widget-main -->
+    </div><!-- /.widget-body widget-box -->
+</div>
+
+
+
+
+
+
+<div class="col-lg-9 col-md-9 col-sm-12 col-xs-12" style="margin-left: -10px; height: 98%;">
+    <div class="widget-body">
+        <div class="widget-main">
+            <div id=" fuelux-wizard-container" class="no-steps-container">
+                <div class="step-content pos-rel">
+                    <div class="step-pane active" data-step="1" style="">
+                        <input type="text" id="myInput" placeholder="Search........" class="form-control" step="display:none">
+                        <table id="JQMenuPermissionList"></table>
+                        <div id="Menupager"></div>
+
+                    </div>
+                </div>
+            </div>
+        </div><!-- /.widget-main -->
+    </div><!-- /.widget-body widget-box -->
+</div>
+
+
+@using (Html.BeginForm(null, null, FormMethod.Post, new { id = "myForm" }))
+{
+    <div class="" style="margin-left:0px;max-height:100px;border-top:solid thin #ccc;bottom:0;width:100%;position:fixed;z-index:900;padding:2px 0 2px 1px">
+
+        <button class="btn btn-primary btn-next" type="button" id="new" onclick="fNew()">
+            <i class="ace-icon fa fa-plus" aria-hidden="true"></i>
+            New
+        </button>
+        <button class="btn btn-primary btn-next" type="button" id="search">
+            <i class="ace-icon fa fa-search" aria-hidden="true"></i>
+            Search
+        </button>
+        <button class="btn btn-primary btn-next" type="submit" id="save">
+            <i class="ace-icon fa fa-floppy-o" aria-hidden="true"></i>
+            Save
+        </button>
+
+        <button class="btn btn-primary btn-next" type="button" data-last="Finish" id="delete" onclick="fDelete()">
+            <i class="ace-icon fa fa-trash-o"></i>
+            Delete
+        </button>
+    </div>
+}         

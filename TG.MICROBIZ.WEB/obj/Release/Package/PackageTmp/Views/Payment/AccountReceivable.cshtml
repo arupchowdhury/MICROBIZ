@@ -1,0 +1,261 @@
+﻿@model TG.MODEL.Accounts.PaymentModel
+@{
+    ViewBag.Title = "Account Payable";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<link href="~/assets/CustomCSS/CSS1.css" rel="stylesheet" />
+<script src="~/assets/PageScript/Payment/AccountReceivable.js"></script>
+
+<div class="widget-header widget-header-blue widget-header-flat">
+    <h6 class="widget-title lighter">@ViewBag.Title</h6>
+</div>
+
+@using (Html.BeginForm())
+{
+    <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+        <div class="col-lg-6 col-md-6 col-sm-12">
+            <div class="widget-body">
+                <div class="widget-main">
+                    <div id="fuelux-wizard-container" class="no-steps-container">
+                        <div class="step-content pos-rel">
+                            <div class="step-pane active" data-step="1" style="min-height:100px">
+
+                                <div class="form-horizontal">
+
+                                    @Html.AntiForgeryToken()
+                                    @Html.ValidationSummary(true)
+
+                                    @*@Html.HiddenFor(m => m.Sid)*@
+                                    <div class="form-group">
+                                        <label for="inputWarning" class="col-lg-4 col-md-4 col-xs-12 col-sm-12 control-label no-padding-right">
+                                            <span class="span">*</span>
+                                            @Html.LabelFor(m => m.Series)
+
+                                        </label>
+                                        <div class="col-lg-4 col-md-4 col-xs-12 col-sm-12">
+                                            <div class="input-group">
+                                                @*@Html.TextBoxFor(m => m.Series, new { @class = "width-100 form-control", required = "required" })*@
+                                                @Html.DropDownListFor(m => m.Series, (List<SelectListItem>)ViewBag.Docseries, new { @class = "width-100 chosen-select form-control", required = "required", title = "BP Type" })
+
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-4 col-md-4 col-xs-12 col-sm-12">
+                                            <div class="input-group">
+                                                @Html.TextBoxFor(m => m.DocNum, new { @class = "width-100 form-control", @readonly = false })
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label for="inputError" class="col-lg-4 col-md-4 col-xs-12 col-sm-12 control-label no-padding-right">
+                                            <span class="span">*</span>
+                                            @Html.LabelFor(m => m.BPType)
+                                        </label>
+
+                                        <div class="col-lg-8 col-md-8 col-xs-12 col-sm-12">
+                                            <span class="block input-icon input-icon-right">
+                                                @*@Html.TextBoxFor(m => m.BPType, new { @class = "width-100 form-control", required = "required" })*@
+                                                @Html.DropDownListFor(m => m.BPType, (List<SelectListItem>)ViewBag.bpType, new { @class = "width-100 chosen-select form-control", required = "required", title = "BP Type" })
+                                            </span>
+                                        </div>
+                                    </div>
+
+
+
+                                    <div class="form-group">
+                                        <label for="inputWarning" class="col-lg-4 col-md-4 col-xs-12 col-sm-12 control-label no-padding-right">
+                                            <span class="span">*</span>
+                                            @Html.LabelFor(m => m.BPCode)
+                                        </label>
+                                        <div class="col-lg-8 col-md-8 col-xs-12 col-sm-12">
+                                            <div class="input-group">
+                                                @Html.TextBoxFor(m => m.BPCode, new { @class = "width-100 form-control", required = "required" })
+                                                <span class="input-group-addon">
+                                                    <i class="ace-icon fa fa-search" id="SearchBPCode" style="cursor:pointer" title="Search Business Partner"></i>
+                                                </span>
+                                            </div>
+
+                                        </div>
+
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label for="inputSuccess" class="col-lg-4 col-md-4 col-xs-12 col-sm-12 control-label no-padding-right">
+                                            <span class="span">*</span>
+                                            @Html.LabelFor(m => m.BPName)
+                                        </label>
+
+                                        <div class="col-lg-8 col-md-8 col-xs-12 col-sm-12">
+                                            <span class="block input-icon input-icon-right">
+                                                @*@Html.TextBoxFor(m => m.Itemtypeid, new { @class = "width-100", required = "required", title = "EmployeeName" })*@
+                                                @Html.TextBoxFor(m => m.BPName, new { @class = "width-100 form-control", required = "required", title = "BPName" })
+                                            </span>
+                                        </div>
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label for="inputSuccess" class="col-lg-4 col-md-4 col-xs-12 col-sm-12 control-label no-padding-right">
+                                            <span class="span">*</span>
+                                            @Html.LabelFor(m => m.DocDate)
+                                        </label>
+
+                                        <div class="col-lg-8 col-md-8 col-xs-12 col-sm-12">
+                                            <span class="block input-icon input-icon-right">
+                                                @Html.TextBoxFor(m => m.DocDate, new { @class = "width-100 form-control date-picker", data_date_format = "dd/mm/yyyy", required = "required", title = "Doc Date" })
+                                                @*@Html.DropDownListFor(m => m.CustomerType, (List<SelectListItem>)ViewBag.BplType, new { @class = "width-100 chosen-select form-control", required = "required", title = "Item Type" })*@
+                                            </span>
+                                        </div>
+                                    </div>
+
+                                    <div class="form-group" style="display:none">
+                                        <label for="inputInfo" class="col-lg-4 col-md-4 col-xs-12 col-sm-12 control-label no-padding-right">
+                                            <span class="span">*</span>
+                                            @Html.LabelFor(m => m.PaymentType)
+                                        </label>
+
+                                        <div class="col-lg-8 col-md-8 col-xs-12 col-sm-12">
+                                            <span class="block input-icon input-icon-right">
+                                                @*@Html.TextBoxFor(m => m.Itemgroupid, new { @class = "width-100", @readonly = "true" })*@
+                                                @Html.TextBoxFor(m => m.PaymentType, new { @class = "width-100 form-control", title = "PaymentType" })
+                                            </span>
+                                        </div>
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label for="inputError2" class="col-lg-4 col-md-4 col-xs-12 col-sm-12 control-label no-padding-right">
+                                            <span class="span">&nbsp;</span>
+                                            @Html.LabelFor(m => m.PaymentTypeName)
+                                        </label>
+
+                                        <div class="col-lg-8 col-md-8 col-xs-12 col-sm-12">
+                                            <span class="block input-icon input-icon-right">
+                                                @Html.TextBoxFor(m => m.PaymentTypeName, new { @class = "width-100 form-control" })
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="inputError2" class="col-lg-4 col-md-4 col-xs-12 col-sm-12 control-label no-padding-right">
+                                            <span class="span">*</span>
+                                            @Html.LabelFor(m => m.PaymentMethod)
+                                        </label>
+
+                                        <div class="col-lg-8 col-md-8 col-xs-12 col-sm-12">
+                                            <span class="block input-icon input-icon-right">
+                                                @Html.DropDownListFor(m => m.PaymentMethod, (List<SelectListItem>)ViewBag.PaymentMethod, new { @class = "width-100 chosen-select form-control", required = "required", title = "Payment Method" })
+                                            </span>
+                                        </div>
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label for="inputError2" class="col-lg-4 col-md-4 col-xs-12 col-sm-12 control-label no-padding-right">
+                                            <span class="span">&nbsp;</span>
+                                            @Html.LabelFor(m => m.CheckNo)
+                                        </label>
+
+                                        <div class="col-lg-8 col-md-8 col-xs-12 col-sm-12">
+                                            <span class="block input-icon input-icon-right">
+                                                @Html.TextBoxFor(m => m.CheckNo, new { @class = "width-100 form-control" })
+                                            </span>
+                                        </div>
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label for="inputError2" class="col-lg-4 col-md-4 col-xs-12 col-sm-12 control-label no-padding-right">
+                                            <span class="span">&nbsp;</span>
+                                            @Html.LabelFor(m => m.BankName)
+                                        </label>
+
+                                        <div class="col-lg-8 col-md-8 col-xs-12 col-sm-12">
+                                            <span class="block input-icon input-icon-right">
+                                                @Html.TextBoxFor(m => m.BankName, new { @class = "width-100 form-control" })
+                                            </span>
+                                        </div>
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label for="inputError2" class="col-lg-4 col-md-4 col-xs-12 col-sm-12 control-label no-padding-right">
+                                            <span class="span">&nbsp;</span>
+                                            @Html.LabelFor(m => m.BranchName)
+                                        </label>
+
+                                        <div class="col-lg-8 col-md-8 col-xs-12 col-sm-12">
+                                            <span class="block input-icon input-icon-right">
+                                                @Html.TextBoxFor(m => m.BranchName, new { @class = "width-100 form-control" })
+                                            </span>
+                                        </div>
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label for="inputError2" class="col-lg-4 col-md-4 col-xs-12 col-sm-12 control-label no-padding-right">
+                                            <span class="span">*</span>
+                                            @Html.LabelFor(m => m.Amount)
+                                        </label>
+
+                                        <div class="col-lg-8 col-md-8 col-xs-12 col-sm-12">
+                                            <span class="block input-icon input-icon-right">
+                                                @Html.TextBoxFor(m => m.Amount, new { @class = "width-100 form-control" })
+                                            </span>
+                                        </div>
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label for="inputError2" class="col-lg-4 col-md-4 col-xs-12 col-sm-12 control-label no-padding-right">
+                                            <span class="span">*</span>
+                                            @Html.LabelFor(m => m.PeriodCode)
+                                        </label>
+
+                                        <div class="col-lg-8 col-md-8 col-xs-12 col-sm-12">
+                                            <span class="block input-icon input-icon-right">
+                                                @Html.TextBoxFor(m => m.PeriodCode, new { @class = "width-100 form-control" })
+                                            </span>
+                                        </div>
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label for="inputError2" class="col-lg-4 col-md-4 col-xs-12 col-sm-12 control-label no-padding-right">
+                                            <span class="span">&nbsp;</span>
+                                            Account Balance
+                                        </label>
+
+                                        <div class="col-lg-8 col-md-8 col-xs-12 col-sm-12">
+                                            <span class="block input-icon input-icon-right">
+                                                <input type="text" class="width-100 form-control" id="Accbalance" readonly="readonly" />
+                                            </span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                </div><!-- /.widget-main -->
+            </div><!-- /.widget-body         widget-box            -->
+        </div>
+    </div>
+
+    <div class="" style="margin-left:0px;max-height:100px;border-top:solid thin #ccc;bottom:0;width:100%;position:fixed;z-index:900;padding:2px 0 2px 1px">
+
+        <button class="btn btn-primary btn-next" type="button" id="new" onclick="fNew()">
+            <i class="ace-icon fa fa-refresh" aria-hidden="true"></i>
+            New
+        </button>
+        <button class="btn btn-info btn-next" type="button" id="search">
+            <i class="ace-icon fa fa-search" aria-hidden="true"></i>
+            Search
+        </button>
+        <button class="btn btn-success btn-next" type="submit" id="save">
+            <i class="ace-icon fa fa-floppy-o" aria-hidden="true"></i>
+            Save
+        </button>
+
+        <button class="btn btn-danger btn-next" type="button" data-last="Finish" id="delete" onclick="fDelete()">
+            <i class="ace-icon fa fa-trash-o"></i>
+            Delete
+        </button>
+
+
+    </div>
+}
+

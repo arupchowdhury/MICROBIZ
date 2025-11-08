@@ -1,0 +1,318 @@
+﻿@model TG.MODEL.Administration.Generalsettings.PeriodMODEL
+@{
+    ViewBag.Title = "Postingperiod";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+@*<link href="~/assets/datepicker/datepicker3.css" rel="stylesheet" />
+<script src="~/assets/datepicker/bootstrap-datepicker.js"></script>*@
+
+<link href="~/assets/CustomCSS/CSS1.css" rel="stylesheet" />
+<link href="~/assets/CustomCSS/JQCSS1.css" rel="stylesheet" />
+<script src="~/assets/PageScript/Generalsettings/Postingperiod.js"></script>
+<link href="~/assets/PageScript/CommonScript/msgBox.css" rel="stylesheet" />
+<script src="~/assets/PageScript/CommonScript/msgBox.js"></script>
+<style>
+    .span {
+        color: red;
+    }
+</style>
+
+
+<div class="widget-header widget-header-blue widget-header-flat">
+    <h6 class="widget-title lighter">@ViewBag.Title</h6>
+</div>
+
+@using (Html.BeginForm())
+{
+
+    <div class="col-lg-12 col-md-12 col-sm-12">
+        <div class="widget-body" id="form">
+            <div class="widget-main">
+                <div id="fuelux-wizard-container" class="no-steps-container">
+                    <div class="step-content pos-rel">
+                        <div class="step-pane active" data-step="1">
+
+                            <div class="form-horizontal col-lg-5 col-md-5 col-sm-12 col-xs-12 offset-lg-4 offset-md-4">
+                                <div class="form-group">
+                                    <label for="inputWarning" class="col-lg-5 col-md-5 col-xs-12 col-sm-12 control-label no-padding-right">
+                                        <span class="span">&nbsp;</span>
+                                        @Html.LabelFor(m => m.Sid)
+                                    </label>
+
+                                    <div class="col-lg-7 col-md-7 col-xs-12 col-sm-12">
+                                        <span class="block input-icon input-icon-right">
+                                            @Html.TextBoxFor(m => m.Sid, new { @class = "width-100 form-control", @readonly = "true" })
+                                        </span>
+                                    </div>
+
+                                </div>
+                                <div class="form-group">
+                                    <label for="inputWarning" class="col-lg-5 col-md-5 col-xs-12 col-sm-12 control-label no-padding-right">
+                                        <span class="span">*</span>
+                                        @Html.LabelFor(m => m.PeriodCode)
+                                    </label>
+
+                                    <div class="col-lg-7 col-md-7 col-xs-12 col-sm-12">
+                                        <span class="block input-icon input-icon-right">
+                                            @*@Html.DropDownListFor(m => m.CustomerID, (List<SelectListItem>)ViewBag.CustomerID, new { @class = "width-100 chosen-select form-control", @readonly = "true", required = "required" })*@
+                                            @*@Html.TextBoxFor(m => m.CustomerID, new { @class = "width-100 chosen-select form-control" })*@
+                                            @Html.TextBoxFor(m => m.PeriodCode, new { @class = "width-100 form-control", required = "required" })
+                                        </span>
+                                    </div>
+
+                                </div>
+                                <div class="form-group">
+                                    <label for="inputWarning" class="col-lg-5 col-md-5 col-xs-12 col-sm-12 control-label no-padding-right">
+                                        <span class="span">*</span>
+                                        @Html.LabelFor(m => m.PeriodName)
+                                    </label>
+
+                                    <div class="col-lg-7 col-md-7 col-xs-12 col-sm-12">
+                                        <span class="block input-icon input-icon-right">
+                                            @*@Html.DropDownListFor(m => m.CustomerID, (List<SelectListItem>)ViewBag.CustomerID, new { @class = "width-100 chosen-select form-control", @readonly = "true", required = "required" })*@
+                                            @*@Html.TextBoxFor(m => m.CustomerID, new { @class = "width-100 chosen-select form-control" })*@
+                                            @Html.TextBoxFor(m => m.PeriodName, new { @class = "width-100 form-control", required = "required" })
+                                        </span>
+                                    </div>
+
+                                </div>
+                                <div class="form-group">
+                                    <label for="inputWarning" class="col-lg-5 col-md-5 col-xs-12 col-sm-12 control-label no-padding-right">
+                                        <span class="span">*</span>
+                                        @Html.LabelFor(m => m.SubPeriod)
+                                    </label>
+
+                                    <div class="col-lg-7 col-md-7 col-xs-12 col-sm-12">
+                                        <span class="block input-icon input-icon-right">
+                                            @Html.DropDownListFor(m => m.SubPeriod, (List<SelectListItem>)ViewBag.Subperiod, new { @class = "width-100 chosen-select form-control", @readonly = "true", required = "required" })
+                                            @*@Html.TextBoxFor(m => m.SubPeriod, new { @class = "width-100 chosen-select form-control" })*@
+                                            @*@Html.TextBoxFor(m => m.SubPeriod, new { @class = "width-100 chosen-select", required = "required" })*@
+                                        </span>
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                            <div class="form-horizontal col-lg-5 col-md-5 col-sm-12 col-xs-12 offset-lg-4 offset-md-4" style="float:right;padding-bottom:5px">
+                                <div class="form-group">
+                                    <label for="inputWarning" class="col-lg-5 col-md-5 col-xs-12 col-sm-12 control-label no-padding-right">
+                                        <span class="span">*</span>
+                                        @Html.LabelFor(m => m.PeriodNum)
+                                    </label>
+
+                                    <div class="col-lg-7 col-md-7 col-xs-12 col-sm-12">
+                                        <span class="block input-icon input-icon-right">
+                                            @*@Html.DropDownListFor(m => m.CustomerID, (List<SelectListItem>)ViewBag.CustomerID, new { @class = "width-100 chosen-select form-control", @readonly = "true", required = "required" })*@
+                                            @*@Html.TextBoxFor(m => m.CustomerID, new { @class = "width-100 chosen-select form-control" })*@
+                                            @Html.TextBoxFor(m => m.PeriodNum, new { @class = "width-100 form-control", required = "required", @readonly = "true" })
+                                        </span>
+                                    </div>
+
+                                </div>
+                                <div class="form-group" style="display:block">
+                                    <label for="inputWarning" class="col-lg-5 col-md-5 col-xs-12 col-sm-12 control-label no-padding-right">
+                                        <span class="span">*</span>
+                                        @Html.LabelFor(m => m.PeriodIndecator)
+                                    </label>
+
+                                    <div class="col-lg-7 col-md-7 col-xs-12 col-sm-12">
+                                        <span class="block input-icon input-icon-right">
+                                            @Html.DropDownListFor(m => m.PeriodIndecator, (List<SelectListItem>)ViewBag.Periodindicator, new { @class = "width-100 chosen-select form-control"})
+                                            @*@Html.TextBoxFor(m => m.CustomerID, new { @class = "width-100 chosen-select form-control" })*@
+                                            @*@Html.TextBoxFor(m => m.PeriodIndecator, new { @class = "width-100", required = "required" })*@
+                                        </span>
+                                    </div>
+
+                                </div>
+                                <div class="form-group">
+                                    <label for="inputWarning" class="col-lg-5 col-md-5 col-xs-12 col-sm-12 control-label no-padding-right">
+                                        <span class="span">*</span>
+                                        @Html.LabelFor(m => m.PeriodStatus)
+                                    </label>
+
+                                    <div class="col-lg-7 col-md-7 col-xs-12 col-sm-12">
+                                        <span class="block input-icon input-icon-right">
+                                            @Html.DropDownListFor(m => m.PeriodStatus, (List<SelectListItem>)ViewBag.Periodstatus, new { @class = "width-100 chosen-select form-control", @readonly = "true", required = "required" })
+                                            @*@Html.TextBoxFor(m => m.CustomerID, new { @class = "width-100 chosen-select form-control" })*@
+                                            @*@Html.TextBoxFor(m => m.PeriodStatus, new { @class = "width-100", required = "required" })*@
+                                        </span>
+                                    </div>
+
+                                </div>
+                                <div class="form-group">
+                                    <label for="inputWarning" class="col-lg-5 col-md-5 col-xs-12 col-sm-12 control-label no-padding-right">
+                                        <span class="span">*</span>
+                                        @Html.LabelFor(m => m.StartOfFiscalYear)
+                                    </label>
+
+                                    <div class="col-lg-7 col-md-7 col-xs-12 col-sm-12">
+                                        <span class="block input-icon input-icon-right">
+                                            @Html.TextBoxFor(m => m.StartOfFiscalYear, new { @class = "width-100 form-control date-picker", data_date_format = "dd/mm/yyyy", required = "required" })
+                                        </span>
+                                    </div>
+
+                                </div>
+
+                                
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div><!-- /.widget-main -->
+        </div><!-- /.widget-body         widget-box            -->
+    </div>
+
+    <hr />
+    <div class="col-lg-12 col-md-12 col-sm-12">
+        <div class="widget-body" id="form">
+            <div class="widget-main">
+                <div id="fuelux-wizard-container" class="no-steps-container">
+                    <div class="step-content pos-rel">
+                        <div class="step-pane active" data-step="1">
+
+                            <div class="form-horizontal col-lg-7 col-md-7 col-sm-12 col-xs-12 offset-lg-4 offset-md-4" style="float:left;margin-top:30px">
+
+
+                                <div class="form-group">
+                                    <label for="inputWarning" class="col-lg-3 col-md-3 col-xs-12 col-sm-12 control-label no-padding-right">
+                                        <span class="span">*</span>
+                                        @Html.LabelFor(m => m.PostingFrom)
+                                    </label>
+
+                                    <div class="col-lg-3 col-md-3 col-xs-12 col-sm-12">
+                                        <span class="block input-icon input-icon-right">
+                                            @Html.TextBoxFor(m => m.PostingFrom, new { @class = "width-100 date-picker form-control", data_date_format = "dd/mm/yyyy", required = "required" })
+                                        </span>
+                                    </div>
+
+                                    <label for="inputWarning" class="col-lg-3 col-md-3 col-xs-12 col-sm-12 control-label no-padding-right">
+                                        <span class="span">*</span>
+                                        @Html.LabelFor(m => m.PostingTo)
+                                    </label>
+
+                                    <div class="col-lg-3 col-md-3 col-xs-12 col-sm-12">
+                                        <span class="block input-icon input-icon-right">
+                                            @Html.TextBoxFor(m => m.PostingTo, new { @class = "width-100 date-picker form-control", data_date_format = "dd/mm/yyyy", required = "required" })
+                                        </span>
+                                    </div>
+
+                                </div>
+
+
+
+                                <div class="form-group">
+                                    <label for="inputWarning" class="col-lg-3 col-md-3 col-xs-12 col-sm-12 control-label no-padding-right">
+                                        <span class="span">*</span>
+                                        @Html.LabelFor(m => m.DueFrom)
+                                    </label>
+
+                                    <div class="col-lg-3 col-md-3 col-xs-12 col-sm-12">
+                                        <span class="block input-icon input-icon-right">
+                                            @Html.TextBoxFor(m => m.DueFrom, new { @class = "width-100 date-picker form-control", data_date_format = "dd/mm/yyyy", required = "required" })
+                                        </span>
+                                    </div>
+                                    <label for="inputWarning" class="col-lg-3 col-md-3 col-xs-12 col-sm-12 control-label no-padding-right">
+                                        <span class="span">*</span>
+                                        @Html.LabelFor(m => m.DueTo)
+                                    </label>
+
+                                    <div class="col-lg-3 col-md-3 col-xs-12 col-sm-12">
+                                        <span class="block input-icon input-icon-right">
+                                            @Html.TextBoxFor(m => m.DueTo, new { @class = "width-100 date-picker form-control", data_date_format = "dd/mm/yyyy", required = "required" })
+                                        </span>
+                                    </div>
+
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="inputWarning" class="col-lg-3 col-md-3 col-xs-12 col-sm-12 control-label no-padding-right">
+                                        <span class="span">*</span>
+                                        @Html.LabelFor(m => m.TaxFrom)
+                                    </label>
+
+                                    <div class="col-lg-3 col-md-3 col-xs-12 col-sm-12">
+                                        <span class="block input-icon input-icon-right">
+                                            @Html.TextBoxFor(m => m.TaxFrom, new { @class = "width-100 date-picker form-control", data_date_format = "dd/mm/yyyy", required = "required" })
+                                        </span>
+                                    </div>
+
+                                    <label for="inputWarning" class="col-lg-3 col-md-3 col-xs-12 col-sm-12 control-label no-padding-right">
+                                        <span class="span">*</span>
+                                        @Html.LabelFor(m => m.TaxTo)
+                                    </label>
+
+                                    <div class="col-lg-3 col-md-3 col-xs-12 col-sm-12">
+                                        <span class="block input-icon input-icon-right">
+                                            @Html.TextBoxFor(m => m.TaxTo, new { @class = "width-100 date-picker form-control", data_date_format = "dd/mm/yyyy", required = "required" })
+                                        </span>
+                                    </div>
+
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="inputWarning" class="col-lg-3 col-md-3 col-xs-12 col-sm-12 control-label no-padding-right">
+                                        <span class="span">*</span>
+                                        @Html.LabelFor(m => m.FiscalYear)
+                                    </label>
+
+                                    <div class="col-lg-3 col-md-3 col-xs-12 col-sm-12">
+                                        <span class="block input-icon input-icon-right">
+                                            @*@Html.DropDownListFor(m => m.CustomerID, (List<SelectListItem>)ViewBag.CustomerID, new { @class = "width-100 chosen-select form-control", @readonly = "true", required = "required" })*@
+                                            @*@Html.TextBoxFor(m => m.CustomerID, new { @class = "width-100 chosen-select form-control" })*@
+                                            @Html.TextBoxFor(m => m.FiscalYear, new { @class = "width-100 form-control", required = "required" })
+                                        </span>
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    @*<link href="~/assets/datepicker/datepicker3.css" rel="stylesheet" />
+    <script src="~/assets/datepicker/bootstrap-datepicker.js"></script>*@
+    @*<input type="text" class="tt" id="gg" />
+    <script type="text/javascript">
+        $('.tt').datepicker({
+            autoclose: true,
+            todayHighlight: true,
+            multidate: false,
+            clearBtn: true,
+            keyboardNavigation: true,
+
+            weekStart: 0,
+            format: "dd/mm/yyyy"
+        });
+    </script>*@
+
+
+    <hr />
+    <div class="" style="margin-left:0px;max-height:100px;border-top:solid thin #ccc;bottom:0;width:100%;position:fixed;z-index:900;padding:2px 0 2px 1px">
+
+        <button class="btn btn-primary btn-next" type="button" id="new" onclick="fNew()">
+            <i class="ace-icon fa fa-plus" aria-hidden="true"></i>
+            New
+        </button>
+        <button class="btn btn-primary btn-next" type="button" id="search">
+            <i class="ace-icon fa fa-search" aria-hidden="true"></i>
+            Search
+        </button>
+        <button class="btn btn-primary btn-next" type="submit" id="save">
+            <i class="ace-icon fa fa-floppy-o" aria-hidden="true"></i>
+            Save
+        </button>
+
+        <button class="btn btn-primary btn-next" type="button" data-last="Finish" id="delete" onclick="fDelete()">
+            <i class="ace-icon fa fa-trash-o"></i>
+            Delete
+        </button>
+
+        
+    </div>
+}

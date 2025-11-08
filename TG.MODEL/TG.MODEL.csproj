@@ -1,0 +1,97 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{50B3E783-E702-4C36-80FB-5A343499DA28}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>TG.MODEL</RootNamespace>
+    <AssemblyName>TG.MODEL</AssemblyName>
+    <TargetFrameworkVersion>v4.5.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <SccProjectName>SAK</SccProjectName>
+    <SccLocalPath>SAK</SccLocalPath>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccProvider>SAK</SccProvider>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Accounts\Financial\JournalDetailsModel.cs" />
+    <Compile Include="Accounts\Financial\JournalMasterModel.cs" />
+    <Compile Include="Accounts\PaymentModel.cs" />
+    <Compile Include="Administration\Accounts\ChartOfAccountsModel.cs" />
+    <Compile Include="Administration\Accounts\DocStatusModel.cs" />
+    <Compile Include="Administration\Accounts\PaymentMethodModel.cs" />
+    <Compile Include="Administration\BusinessPartner\BusinessPartnerTypeModel.cs" />
+    <Compile Include="Administration\BusinessPartner\CustomerTypeModel.cs" />
+    <Compile Include="Administration\Company\CompanyInfoModel.cs" />
+    <Compile Include="Administration\Generalsettings\DocdetailsMODEL.cs" />
+    <Compile Include="Administration\Generalsettings\DocmasterMODEL.cs" />
+    <Compile Include="Administration\Generalsettings\PeriodindecatorMODEL.cs" />
+    <Compile Include="Administration\Generalsettings\PeriodMODEL.cs" />
+    <Compile Include="Administration\Generalsettings\PeriodstatusMODEL.cs" />
+    <Compile Include="Administration\Generalsettings\SubperiodMODEL.cs" />
+    <Compile Include="Administration\Inventorysettings\ItemgroupaccounttagMODEL.cs" />
+    <Compile Include="Administration\Inventorysettings\ItemgroupMODEL.cs" />
+    <Compile Include="Administration\Inventorysettings\ItemtypeMODEL.cs" />
+    <Compile Include="Administration\Inventorysettings\WhMODEL.cs" />
+    <Compile Include="Administration\Security\LeftmenuMODEL.cs" />
+    <Compile Include="Administration\Security\MenuPermissionModel.cs" />
+    <Compile Include="Administration\Security\ModuleMODEL.cs" />
+    <Compile Include="Administration\Security\UserinformationMODEL.cs" />
+    <Compile Include="BusinessPartner\BusinessPartnerModel.cs" />
+    <Compile Include="Class1.cs" />
+    <Compile Include="Inventory\InventoryTransDetailsModel.cs" />
+    <Compile Include="Inventory\InventoryTransMasterModel.cs" />
+    <Compile Include="Inventory\ItemmasterMODEL.cs" />
+    <Compile Include="Inventory\ItemWiseWHModel.cs" />
+    <Compile Include="Inventory\WHJournalDetailsModel.cs" />
+    <Compile Include="Inventory\WHJournalMasterModel.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Report\PreViewReportModel.cs" />
+    <Compile Include="Report\ReportChildModel.cs" />
+    <Compile Include="Report\ReportMenu.cs" />
+    <Compile Include="Report\ReportModuleModel.cs" />
+    <Compile Include="Report\ReportParameterModel.cs" />
+    <Compile Include="SalesAR\DeliveryDetailsModel.cs" />
+    <Compile Include="SalesAR\DeliveryMasterModel.cs" />
+    <Compile Include="SalesAR\SalesDetailsModel.cs" />
+    <Compile Include="SalesAR\SalesMasterModel.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\TG.DAL\TG.DAL.csproj">
+      <Project>{19f955a6-d342-4107-8f24-443e80166610}</Project>
+      <Name>TG.DAL</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

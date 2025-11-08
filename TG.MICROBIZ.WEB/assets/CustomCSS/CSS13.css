@@ -1,0 +1,280 @@
+﻿body {
+    font-family:Tahoma;
+}
+
+.widget-box {
+    padding: 0;
+    box-shadow: none;
+    margin: 3px 0;
+    border: 1px solid #CCC;
+}
+.widget-header-flat {
+    background: #F7F7F7;
+}
+.widget-header {
+    -webkit-box-sizing: content-box;
+    -moz-box-sizing: content-box;
+    box-sizing: content-box;
+    position: relative;
+    min-height: 38px;
+    background: repeat-x #f7f7f7;
+    background-image: -webkit-linear-gradient(top,#FFF 0,#EEE 100%);
+    background-image: -o-linear-gradient(top,#FFF 0,#EEE 100%);
+    background-image: linear-gradient(to bottom,#FFF 0,#EEE 100%);
+    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#ffffffff', endColorstr='#ffeeeeee', GradientType=0);
+    color: #669FC7;
+    border-bottom: 1px solid #DDD;
+    padding-left: 12px;
+}
+
+input[type=email], input[type=url], input[type=search], 
+input[type=tel], input[type=color], input[type=text], 
+input[type=password], input[type=datetime], 
+input[type=datetime-local], input[type=date], 
+input[type=month], input[type=time], input[type=week], 
+input[type=number], textarea {
+    border-radius: 0!important;
+    color: #858585;
+    background-color: #FFF;
+    /*border: 1px solid rgb(131, 22, 11);*/
+    padding: 2px 4px 2px;
+    font-size: 11px;
+    font-family: inherit;
+    -webkit-box-shadow: none!important;
+    box-shadow: none!important;
+    -webkit-transition-duration: .1s;
+    transition-duration: .1s;
+}
+.form-group input[type=email], .form-group input[type=url], 
+.form-group input[type=search], .form-group input[type=tel], 
+.form-group input[type=color], .form-group input[type=text], 
+.form-group input[type=password], .form-group input[type=datetime], 
+.form-group input[type=datetime-local], .form-group input[type=date], 
+.form-group input[type=month], .form-group input[type=time], 
+.form-group input[type=week], .form-group input[type=number], 
+.form-group select, .form-group textarea {
+    background: #FFF;
+    font-size: 12px;
+}
+
+label{
+    font-size:12px;  
+    font-weight:bold;
+}
+.form-group {
+    margin-bottom: 1px;
+}
+.form-control, output {
+    font-size: 12px;
+    line-height: 1.42857143;
+    color: #555;
+    border: 1px solid #ccc;
+}
+.form-control{
+    height: 24px;
+}
+select.form-control {
+    padding: 1px 6px;
+}
+.form-group>label[class*=col-] {
+    margin-bottom: 0px;
+}
+.widget-main {
+    padding: 0px 0px 0px 0px;
+}
+select {
+    padding: 0px 4px;
+    height: 24px;
+}
+.form-horizontal .control-label {
+    text-align: left;
+    margin-bottom: 0;
+    padding-top: 7px;
+}
+.customheader{
+    position:fixed;
+    top:0;
+    width:100%;
+    background-color: rgb(98, 168, 209);
+    z-index:900;
+}
+.input-group-addon {
+    padding: 0px 12px;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1;
+    color: #555;
+    text-align: center;
+    background-color: #eee;
+    border: 1px solid #ccc;
+    border-radius: 4px;   
+}
+/*.input-group {
+    position: relative;
+    display: table;
+    border-collapse: separate;
+    font-size: 12px;
+    line-height: 1.42857143;
+    color: #555;
+    border:thin solid rgb(131, 22, 11);
+}*/
+
+@media (max-width: 768px) {
+  .btn {
+	font-size:10px;
+    padding:4px 6px;
+  }
+}
+
+@media (min-width: 768px) {
+  .btn {
+	font-size:10px;
+    padding:4px 6px;
+  }
+}
+  
+@media (min-width: 992px) {
+  .btn {
+	font-size:11px;
+    padding:6px 5px;
+  }
+}
+ 
+@media (min-width: 1200px) {
+  .btn {
+    
+    padding:8px 8px;
+	font-size:11px;
+  }
+}
+
+/***/
+
+.input-group-addon {
+        padding: 0px 12px;
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 1;
+        color: #555;
+        text-align: center;
+        background-color: #eee;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+    }
+
+    .ace {
+        z-index: -100 !important;
+        width: 1px !important;
+        height: 1px !important;
+        clip: rect(1px,1px,1px,1px);
+        position: absolute;
+    }
+
+    .btn {
+        color: #000 !important;
+        text-shadow: 0 -1px 0 rgba(0,0,0,.25);
+        background-image: none !important;
+        border: 0px solid #FFF;
+        border-radius: 0;
+        box-shadow: none !important;
+        -webkit-transition: background-color .15s,border-color .15s,opacity .15s;
+        -o-transition: background-color .15s,border-color .15s,opacity .15s;
+        transition: background-color .15s,border-color .15s,opacity .15s;
+        vertical-align: middle;
+        margin: 0;
+        position: relative;
+    }
+
+
+/**Modal section*/
+.selected{
+    background-color: #C7D3A9;
+    color: #000;  
+}
+
+.td {border: 1px #DDD solid; padding: 5px; cursor: pointer;}
+.bootstrap-dialog.size-normal .bootstrap-dialog-message {
+    font-size: 12px;    
+}
+
+.table > tbody > tr > td, .table > tbody > tr > th, .table > tfoot > tr > td, .table > tfoot > tr > th, .table > thead > tr > td, .table > thead > tr > th {
+    padding: 8px;
+    line-height: .8;
+    vertical-align: top;
+    border-top: 1px solid #fffafa;
+    text-align:center;
+    cursor:pointer;
+}
+
+.bootstrap-dialog.type-primary .modal-header {
+    background-color: #5da1db;
+}
+.bootstrap-dialog .modal-header {
+    border-top-left-radius: 0px;
+    border-top-right-radius: 0px;
+}
+.modal-header .close {
+    font-size: 18px;
+}
+.bootstrap-dialog.size-normal .bootstrap-dialog-title {
+    font-size: 14px;
+}
+.modal-header {
+    padding: 10px;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.modal-dialog {
+    width: 80%;
+    height:60%;
+    margin: 30px auto;
+}
+
+
+.paging-nav {
+  text-align: right;
+  padding-top: 2px;
+}
+
+.paging-nav a {
+  margin: auto 1px;
+  text-decoration: none;
+  display: inline-block;
+  padding: 1px 7px;
+  background: #91b9e6;
+  color: white;
+  border-radius: 3px;
+}
+
+.paging-nav .selected-page {
+  background: #187ed5;
+  font-weight: bold;
+}
+.paging-nav,
+#tableData {
+  width: 100%;
+  margin: 0 auto;
+  font-family: Tahoma,Arial, sans-serif;
+}
+
+/***********************************************************************/
+      .nav-list>li>a {
+    display: block;
+    height: 39px;
+    line-height: 15px;
+    padding-left: 7px;
+    text-shadow: none!important;
+    font-size: 12px;
+    font-weight: bold;
+}
+      .no-skin .nav-list>li .submenu>li>a {
+    border-top-color: #E4E4E4;
+    background-color: #FFF;
+    color: #616161;
+    font-size: 11px;
+    font-weight: bold;
+}
+      a.child{
+          font-size:11px;
+          color:#616161
+      }

@@ -1,0 +1,86 @@
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MANAGER\bin\Debug\TG.MANAGER.dll
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MANAGER\bin\Debug\TG.MANAGER.pdb
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MANAGER\bin\Debug\BGW.DAL.dll
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MANAGER\bin\Debug\TG.MODEL.dll
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MANAGER\bin\Debug\System.Web.Mvc.dll
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MANAGER\bin\Debug\System.Web.Razor.dll
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MANAGER\bin\Debug\System.Web.WebPages.Razor.dll
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MANAGER\bin\Debug\System.Web.WebPages.dll
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MANAGER\bin\Debug\Microsoft.Web.Infrastructure.dll
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MANAGER\bin\Debug\System.Web.WebPages.Deployment.dll
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MANAGER\bin\Debug\BGW.DAL.pdb
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MANAGER\bin\Debug\TG.MODEL.pdb
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MANAGER\bin\Debug\System.Web.Mvc.xml
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MANAGER\bin\Debug\System.Web.Razor.xml
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MANAGER\bin\Debug\System.Web.WebPages.Razor.xml
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MANAGER\bin\Debug\System.Web.WebPages.xml
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MANAGER\bin\Debug\System.Web.WebPages.Deployment.xml
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MANAGER\obj\Debug\TG.MANAGER.csprojResolveAssemblyReference.cache
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MANAGER\obj\Debug\TG.MANAGER.dll
+E:\Tri-Geek\Micro business\Microbiz\TG.MICROBIZ\TG.MANAGER\obj\Debug\TG.MANAGER.pdb
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MANAGER\bin\Debug\TG.MANAGER.dll
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MANAGER\bin\Debug\TG.MANAGER.pdb
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MANAGER\bin\Debug\BGW.DAL.dll
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MANAGER\bin\Debug\System.Web.Mvc.dll
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MANAGER\bin\Debug\TG.MODEL.dll
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MANAGER\bin\Debug\System.Web.Razor.dll
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MANAGER\bin\Debug\System.Web.WebPages.Razor.dll
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MANAGER\bin\Debug\System.Web.WebPages.dll
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MANAGER\bin\Debug\Microsoft.Web.Infrastructure.dll
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MANAGER\bin\Debug\System.Web.WebPages.Deployment.dll
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MANAGER\bin\Debug\BGW.DAL.pdb
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MANAGER\bin\Debug\TG.MODEL.pdb
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MANAGER\bin\Debug\System.Web.Mvc.xml
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MANAGER\bin\Debug\System.Web.Razor.xml
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MANAGER\bin\Debug\System.Web.WebPages.Razor.xml
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MANAGER\bin\Debug\System.Web.WebPages.xml
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MANAGER\bin\Debug\System.Web.WebPages.Deployment.xml
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MANAGER\obj\Debug\TG.MANAGER.csprojAssemblyReference.cache
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MANAGER\obj\Debug\TG.MANAGER.csproj.CoreCompileInputs.cache
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MANAGER\obj\Debug\TG.MANAGER.csproj.CopyComplete
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MANAGER\obj\Debug\TG.MANAGER.dll
+E:\Software_Project\Micro business\Microbiz\TG.MICROBIZ\TG.MANAGER\obj\Debug\TG.MANAGER.pdb
+F:\Microbusiness\TG.MICROBIZ\TG.MANAGER\bin\Debug\TG.MANAGER.dll
+F:\Microbusiness\TG.MICROBIZ\TG.MANAGER\bin\Debug\TG.MANAGER.pdb
+F:\Microbusiness\TG.MICROBIZ\TG.MANAGER\bin\Debug\BGW.DAL.dll
+F:\Microbusiness\TG.MICROBIZ\TG.MANAGER\bin\Debug\System.Web.Mvc.dll
+F:\Microbusiness\TG.MICROBIZ\TG.MANAGER\bin\Debug\TG.MODEL.dll
+F:\Microbusiness\TG.MICROBIZ\TG.MANAGER\bin\Debug\System.Web.Razor.dll
+F:\Microbusiness\TG.MICROBIZ\TG.MANAGER\bin\Debug\System.Web.WebPages.Razor.dll
+F:\Microbusiness\TG.MICROBIZ\TG.MANAGER\bin\Debug\System.Web.WebPages.dll
+F:\Microbusiness\TG.MICROBIZ\TG.MANAGER\bin\Debug\Microsoft.Web.Infrastructure.dll
+F:\Microbusiness\TG.MICROBIZ\TG.MANAGER\bin\Debug\System.Web.WebPages.Deployment.dll
+F:\Microbusiness\TG.MICROBIZ\TG.MANAGER\bin\Debug\BGW.DAL.pdb
+F:\Microbusiness\TG.MICROBIZ\TG.MANAGER\bin\Debug\TG.MODEL.pdb
+F:\Microbusiness\TG.MICROBIZ\TG.MANAGER\bin\Debug\System.Web.Mvc.xml
+F:\Microbusiness\TG.MICROBIZ\TG.MANAGER\bin\Debug\System.Web.Razor.xml
+F:\Microbusiness\TG.MICROBIZ\TG.MANAGER\bin\Debug\System.Web.WebPages.Razor.xml
+F:\Microbusiness\TG.MICROBIZ\TG.MANAGER\bin\Debug\System.Web.WebPages.xml
+F:\Microbusiness\TG.MICROBIZ\TG.MANAGER\bin\Debug\System.Web.WebPages.Deployment.xml
+F:\Microbusiness\TG.MICROBIZ\TG.MANAGER\obj\Debug\TG.MANAGER.csprojAssemblyReference.cache
+F:\Microbusiness\TG.MICROBIZ\TG.MANAGER\obj\Debug\TG.MANAGER.csproj.CoreCompileInputs.cache
+F:\Microbusiness\TG.MICROBIZ\TG.MANAGER\obj\Debug\TG.MANAGER.csproj.CopyComplete
+F:\Microbusiness\TG.MICROBIZ\TG.MANAGER\obj\Debug\TG.MANAGER.dll
+F:\Microbusiness\TG.MICROBIZ\TG.MANAGER\obj\Debug\TG.MANAGER.pdb
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MANAGER\bin\Debug\TG.MANAGER.dll
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MANAGER\bin\Debug\TG.MANAGER.pdb
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MANAGER\bin\Debug\BGW.DAL.dll
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MANAGER\bin\Debug\System.Web.Mvc.dll
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MANAGER\bin\Debug\TG.MODEL.dll
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MANAGER\bin\Debug\System.Web.Razor.dll
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MANAGER\bin\Debug\System.Web.WebPages.Razor.dll
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MANAGER\bin\Debug\System.Web.WebPages.dll
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MANAGER\bin\Debug\Microsoft.Web.Infrastructure.dll
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MANAGER\bin\Debug\System.Web.WebPages.Deployment.dll
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MANAGER\bin\Debug\BGW.DAL.pdb
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MANAGER\bin\Debug\TG.MODEL.pdb
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MANAGER\bin\Debug\System.Web.Mvc.xml
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MANAGER\bin\Debug\System.Web.Razor.xml
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MANAGER\bin\Debug\System.Web.WebPages.Razor.xml
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MANAGER\bin\Debug\System.Web.WebPages.xml
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MANAGER\bin\Debug\System.Web.WebPages.Deployment.xml
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MANAGER\obj\Debug\TG.MANAGER.csprojAssemblyReference.cache
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MANAGER\obj\Debug\TG.MANAGER.csproj.CoreCompileInputs.cache
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MANAGER\obj\Debug\TG.MANAGER.csproj.CopyComplete
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MANAGER\obj\Debug\TG.MANAGER.dll
+D:\BGW PROJECT\TG.MICROBIZ\TG.MICROBIZ\TG.MANAGER\obj\Debug\TG.MANAGER.pdb

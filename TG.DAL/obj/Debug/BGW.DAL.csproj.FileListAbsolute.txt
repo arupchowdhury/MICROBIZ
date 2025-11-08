@@ -1,0 +1,5 @@
+E:\Arup's Work\ASSET\BGW.DAL\BGW.DAL\bin\Debug\BGW.DAL.dll
+E:\Arup's Work\ASSET\BGW.DAL\BGW.DAL\bin\Debug\BGW.DAL.pdb
+E:\Arup's Work\ASSET\BGW.DAL\BGW.DAL\obj\Debug\BGW.DAL.csprojResolveAssemblyReference.cache
+E:\Arup's Work\ASSET\BGW.DAL\BGW.DAL\obj\Debug\BGW.DAL.dll
+E:\Arup's Work\ASSET\BGW.DAL\BGW.DAL\obj\Debug\BGW.DAL.pdb

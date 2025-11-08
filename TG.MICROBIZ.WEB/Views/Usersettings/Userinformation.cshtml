@@ -1,0 +1,254 @@
+﻿@model TG.MODEL.Administration.Security.UserinformationMODEL
+@{
+    ViewBag.Title = "::User Information::";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+<link href="~/assets/CustomCSS/CSS1.css" rel="stylesheet" />
+<link href="~/assets/CustomCSS/JQCSS1.css" rel="stylesheet" />
+<script src="~/assets/PageScript/UserSettings/UserInformation.js"></script>
+<style type="text/css">
+    .input-group-addon {
+        padding: 0px 12px;
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 1;
+        color: #555;
+        text-align: center;
+        background-color: #eee;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+    }
+
+    .ace {
+        z-index: -100 !important;
+        width: 1px !important;
+        height: 1px !important;
+        clip: rect(1px,1px,1px,1px);
+        position: absolute;
+    } 
+
+   
+</style>
+@using (Html.BeginForm(null, null, FormMethod.Post, new { id = "myForm" }))
+{
+    <div class="widget-header widget-header-blue widget-header-flat">
+        <h6 class="widget-title lighter">@ViewBag.Title</h6>
+    </div>
+    <div class="col-lg-4 col-md-4 col-sm-12">
+        @*<div class="widget-header widget-header-blue widget-header-flat">
+                <h6 class="widget-title lighter">User Information</h6>
+            </div>*@
+
+        <div class="widget-body">
+            <div class="widget-main">
+                <div id="fuelux-wizard-container" class="no-steps-container">
+                    <div class="step-content pos-rel">
+                        <div class="step-pane active" data-step="1">
+
+                            <div class="form-horizontal">
+
+                                @Html.AntiForgeryToken()
+                                @Html.ValidationSummary(true)
+                                <div class="form-group">
+                                    <label for="inputWarning" class="col-lg-4 col-md-4 col-xs-12 col-sm-12 control-label no-padding-right">
+                                        @Html.LabelFor(m => m.SystemId)
+                                     
+                                    </label>
+
+                                    <div class="col-lg-8 col-md-8 col-xs-12 col-sm-12">
+                                        <span class="block input-icon input-icon-right">
+                                            @Html.TextBoxFor(m => m.SystemId, new { @class = "width-100 form-control", @readonly = "true" })
+                                            @*<i class="ace-icon fa fa-leaf"></i>*@
+                                        </span>
+                                    </div>
+                                    @*<div class="help-block col-xs-12 col-sm-reset inline"> Warning tip help! </div>*@
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="inputError" class="col-lg-4 col-md-4 col-xs-12 col-sm-12 control-label no-padding-right">
+                                        @Html.LabelFor(m => m.Employecode)
+                                    </label>
+
+                                    <div class="col-lg-8 col-md-8 col-xs-12 col-sm-12">
+                                        <span class="block input-icon input-icon-right">
+                                            @Html.TextBoxFor(m => m.Employecode, new { @class = "width-100 form-control"})
+                                            @*<i class="ace-icon fa fa-times-circle"></i>*@
+                                        </span>
+                                    </div>
+                                    @*<div class="help-block col-xs-12 col-sm-reset inline"> Error tip help! </div>*@
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="inputSuccess" class="col-lg-4 col-md-4 col-xs-12 col-sm-12 control-label no-padding-right">
+                                        @Html.LabelFor(m => m.Employename)
+                                    </label>
+
+                                    <div class="col-lg-8 col-md-8 col-xs-12 col-sm-12">
+                                        <span class="block input-icon input-icon-right">
+                                            @Html.TextBoxFor(m => m.Employename, new { @class = "width-100 form-control", required = "required", title = "EmployeeName" })
+                                            @*<input type="text" id="inputSuccess" class="width-100">*@
+                                            @*<i class="ace-icon fa fa-check-circle"></i>*@
+                                        </span>
+                                    </div>
+                                    @*<div class="help-block col-xs-12 col-sm-reset inline"> Success tip help! </div>*@
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="inputInfo" class="col-lg-4 col-md-4 col-xs-12 col-sm-12 control-label no-padding-right">
+                                        @Html.LabelFor(m => m.Email)
+                                    </label>
+
+                                    <div class="col-lg-8 col-md-8 col-xs-12 col-sm-12">
+                                        <div class="input-group">
+                                            <span class="input-group-addon">
+                                                <i class="ace-icon fa fa-envelope"></i>
+                                            </span>
+                                            @Html.TextBoxFor(m => m.Email, new { @class = "width-100 form-control"})
+                                            @*<input type="tel" id="phone" name="phone">*@
+                                        </div>
+
+                                    </div>
+                                    @*<div class="help-block col-xs-12 col-sm-reset inline"> Info tip help! </div>*@
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="inputError2" class="col-lg-4 col-md-4 col-xs-12 col-sm-12 control-label no-padding-right">
+                                        @Html.LabelFor(m => m.Cell)
+                                    </label>
+
+                                    <div class="col-lg-8 col-md-8 col-xs-12 col-sm-12">
+                                        <div class="input-group">
+                                            <span class="input-group-addon">
+                                                <i class="ace-icon fa fa-phone"></i>
+                                            </span>
+                                            @Html.TextBoxFor(m => m.Cell, new { @class = "width-100 form-control", @id = "Phone"})
+                                            @*<input type="tel" id="phone" name="phone">*@
+                                        </div>
+
+                                    </div>
+                                    @*<div class="help-block col-xs-12 col-sm-reset inline"> Error tip help! </div>*@
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="inputError2" class="col-lg-4 col-md-4 col-xs-12 col-sm-12 control-label no-padding-right">
+                                        @Html.LabelFor(m => m.Username)
+                                    </label>
+
+                                    <div class="col-lg-8 col-md-8 col-xs-12 col-sm-12">
+                                        <span class="input-icon block">
+                                            @Html.TextBoxFor(m => m.Username, new { @class = "width-100 form-control", required = "required" })
+                                            @*<input type="text" id="inputError2" class="width-100">*@
+                                            @*<i class="ace-icon fa fa-times-circle red"></i>*@
+                                        </span>
+                                    </div>
+                                    @*<div class="help-block col-xs-12 col-sm-reset inline"> Error tip help! </div>*@
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="inputError2" class="col-lg-4 col-md-4 col-xs-12 col-sm-12 control-label no-padding-right">
+                                        @Html.LabelFor(m => m.Password)
+                                    </label>
+
+                                    <div class="col-lg-8 col-md-8 col-xs-12 col-sm-12">
+                                        <div class="input-group">
+                                            <span class="input-group-addon">
+                                                <i class="ace-icon fa fa-key"></i>
+                                            </span>
+                                            @Html.PasswordFor(m => m.Password, new { @class = "width-100 form-control", required = "required" })
+                                            @*<input type="tel" id="phone" name="phone">*@
+                                        </div>
+                                    </div>
+                                    @*<div class="help-block col-xs-12 col-sm-reset inline"> Error tip help! </div>*@
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="inputError2" class="col-lg-4 col-md-4 col-xs-12 col-sm-12 control-label no-padding-right">
+                                        @Html.LabelFor(m => m.Confirmpassword)
+                                    </label>
+
+                                    <div class="col-lg-8 col-md-8 col-xs-12 col-sm-12">
+                                        <div class="input-group">
+                                            <span class="input-group-addon">
+                                                <i class="ace-icon fa fa-check"></i>
+                                            </span>
+                                            @Html.PasswordFor(m => m.Confirmpassword, new { @class = "width-100 form-control", required = "required" })
+                                            @*<input type="tel" id="phone" name="phone">*@
+                                        </div>
+                                    </div>
+                                </div>
+                                @*<div class="help-block col-xs-12 col-sm-reset inline"> Error tip help! </div>*@
+                                @*<div class="space-8"></div>*@
+
+                                <div class="form-group">
+                                    <div class="col-xs-12 col-sm-4 col-lg-offset-4 col-md-offset-4">
+                                        <label>
+                                            @Html.CheckBoxFor(m => m.User)
+                                            <span class="lbl"> @Html.LabelFor(m => m.User)</span>
+                                        </label>
+                                    </div>
+                                    <div class="col-xs-12 col-sm-4">
+                                        <label>                                           
+                                            @Html.CheckBoxFor(m => m.IsActive)                                          
+                                            <span class="lbl"> @Html.LabelFor(m => m.IsActive)</span>
+                                        </label>
+                                    </div>
+                                </div>
+
+
+                            </div>
+
+
+
+                        </div>
+                    </div>
+                </div>
+
+
+            </div><!-- /.widget-main -->
+        </div><!-- /.widget-body         widget-box            -->
+    </div>
+
+
+    <div class="" style="margin-left:0px;max-height:100px;border-top:solid thin #ccc;bottom:0;width:100%;position:fixed;z-index:900;padding:2px 0 2px 1px">
+
+        <button class="btn btn-primary btn-next" type="button" id="new" onclick="fNew()">
+            <i class="ace-icon fa fa-plus" aria-hidden="true"></i>
+            New
+        </button>
+        <button class="btn btn-primary btn-next" type="button" id="search">
+            <i class="ace-icon fa fa-search" aria-hidden="true"></i>
+            Search
+        </button>
+        <button class="btn btn-primary btn-next" type="submit" id="save">
+            <i class="ace-icon fa fa-floppy-o" aria-hidden="true"></i>
+            Save
+        </button>
+
+        <button class="btn btn-primary btn-next" type="button" data-last="Finish" id="delete" onclick="fDelete()">
+            <i class="ace-icon fa fa-trash-o"></i>
+            Delete
+        </button>
+
+
+    </div>
+}
+<div class="col-lg-8 col-md-8 col-sm-12" style="margin-left: 0px; height: 100%;">
+    <div class="widget-body">
+        <div class="widget-main">
+            <div id="fuelux-wizard-container" class="no-steps-container">
+                <div class="step-content pos-rel">
+                    <div class="step-pane active" data-step="1" style="overflow-x:scroll">
+
+                        <table id="JQUserInformation"></table>
+                        <div id="pager"></div>
+
+                    </div>
+                </div>
+            </div>
+        </div><!-- /.widget-main -->
+    </div><!-- /.widget-body widget-box -->
+</div>
+<hr />
+
+
+

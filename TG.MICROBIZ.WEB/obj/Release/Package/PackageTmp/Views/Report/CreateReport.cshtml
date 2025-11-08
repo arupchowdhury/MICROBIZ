@@ -1,0 +1,180 @@
+﻿@model TG.MODEL.Report.ReportMenuModel
+@{
+    ViewBag.Title = "::Create report::";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+
+@*<link href="~/assets/ReportTreeMenu/skin-win8/ui.easytree.css" rel="stylesheet" />*@
+<link href="~/assets/ReportTreeMenu/skin-xp/ui.easytree.css" rel="stylesheet" />
+@*<link href="~/assets/ReportTreeMenu/skin-win7/ui.easytree.css" rel="stylesheet" />*@
+@*<link href="~/assets/ReportTreeMenu/skin-lion/ui.easytree.css" rel="stylesheet" />*@
+<script src="~/assets/ReportTreeMenu/jquery.easytree.js"></script>
+<script src="~/assets/PageScript/Report/CreateReport.js"></script>
+<script src="~/assets/PageScript/CommonScript/JQGCommon.js"></script>
+<style type="text/css">
+    span.easytree-active a, span.easytree-active span.easytree-title {
+        background-color: #62A8D1 !important;
+        color: white !important;
+    }
+
+    ul.easytree-container {
+        font-family: tahoma, arial, helvetica;
+        font-size: 10pt;
+        white-space: nowrap;
+        padding: 3px;
+        margin: 0;
+        background-color: white;
+        border: 1px dotted gray;
+        overflow: auto;
+        line-height: 1.5;
+    }
+
+    textarea {
+        line-height: 1.5;
+    }
+
+    .span {
+        color: red;
+    }
+</style>
+<div class="widget-header widget-header-blue widget-header-flat">
+    <h6 class="widget-title lighter">@ViewBag.Title</h6>
+</div>
+
+@using (Html.BeginForm(null, null, FormMethod.Post, new { id = "myForm" }))
+{
+    <div class="col-lg-12 col-md-12 col-sm-12">
+        <div class="widget-body">
+            <div class="widget-main">
+                <div id="fuelux-wizard-container" class="no-steps-container">
+                    <div class="step-content pos-rel">
+                        <div class="step-pane active" data-step="1">
+                            <div id="demo_menu" class="col-lg-5 col-md-5">
+
+                            </div>
+                            <div class="col-lg-7 col-md-7" style="height:250px">
+                                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                                    <div class="form-horizontal">
+                                        <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12">
+                                            @Html.HiddenFor(m => m.ReportID)
+                                            <div class="form-group">
+                                                <label for="inputWarning" class="col-lg-4 col-md-4 col-xs-12 col-sm-12 control-label no-padding-right">
+                                                    <span class="span">*</span>
+                                                    @Html.LabelFor(m => m.ModuleID)
+                                                </label>
+
+                                                <div class="col-lg-8 col-md-8 col-xs-12 col-sm-12">
+                                                    <span class="block input-icon input-icon-right">
+                                                        @Html.DropDownListFor(m => m.ModuleID, (List<SelectListItem>)ViewBag.Module, new { @class = "width-100 chosen-select form-control", @readonly = "true", required = "required" })
+                                                    </span>
+                                                </div>
+
+                                            </div>
+
+                                            <div class="form-group">
+                                                <label for="inputError" class="col-lg-4 col-md-4 col-xs-12 col-sm-12 control-label no-padding-right">
+                                                    <span class="span">*</span>
+                                                    @Html.LabelFor(m => m.ParentID)
+                                                </label>
+
+                                                <div class="col-lg-8 col-md-8 col-xs-12 col-sm-12">
+                                                    <span class="block input-icon input-icon-right">
+                                                        @Html.DropDownListFor(m => m.ParentID, (List<SelectListItem>)ViewBag.ParentID, new { @class = "width-100 chosen-select form-control", @readonly = "true", required = "required" })
+                                                    </span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12">
+                                            <div class="form-group">
+                                                <label for="inputSuccess" class="col-lg-4 col-md-4 col-xs-12 col-sm-12 control-label no-padding-right">
+                                                    <span class="span">*</span>
+                                                    @Html.LabelFor(m => m.MenuName)
+                                                </label>
+
+                                                <div class="col-lg-8 col-md-8 col-xs-12 col-sm-12">
+                                                    <span class="block input-icon input-icon-right">
+                                                        @Html.TextBoxFor(m => m.MenuName, new { @class = "width-100 form-control", title = "Menu Name", required = "required" })
+                                                    </span>
+                                                </div>
+                                            </div>
+
+                                            <div class="form-group">
+                                                <label for="inputSuccess" class="col-lg-4 col-md-4 col-xs-12 col-sm-12 control-label no-padding-right">
+                                                    <span class="span">*</span>
+                                                    @Html.LabelFor(m => m.DisplayName)
+                                                </label>
+
+                                                <div class="col-lg-8 col-md-8 col-xs-12 col-sm-12">
+                                                    <span class="block input-icon input-icon-right">
+                                                        @Html.TextBoxFor(m => m.DisplayName, new { @class = "width-100 form-control", title = "Display Name", required = "required" })
+                                                    </span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                                            <div class="form-group">
+                                                <label for="inputSuccess" class="col-lg-2 col-md-2 col-xs-12 col-sm-12 control-label no-padding-right">
+                                                    <span class="span">*</span>
+                                                    @Html.LabelFor(m => m.ReportPath)
+                                                </label>
+
+                                                <div class="col-lg-10 col-md-10 col-xs-12 col-sm-12">
+                                                    <span class="block input-icon input-icon-right">
+                                                        @Html.TextBoxFor(m => m.ReportPath, new { @class = "col-lg-12 col-md-12 col-sm-12 col-xs-12 form-control", title = "Report Path" })
+                                                    </span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-lg-12 col-md-12 col-sm-12" style="margin-left: 0px; height: 100%;">
+                                    <div class="widget-body">
+                                        <div class="widget-main">
+                                            <div id="fuelux-wizard-container" class="no-steps-container">
+                                                <div class="step-content pos-rel">
+                                                    <div class="step-pane active" data-step="1">
+
+                                                        <table id="JQReportParam"></table>
+                                                        <div id="JQReportpager"></div>
+
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div><!-- /.widget-main -->
+                                    </div><!-- /.widget-body widget-box -->
+                                </div>
+                                <hr />
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div><!-- /.widget-main -->
+        </div><!-- /.widget-body         widget-box            -->
+    </div>
+
+    <div class="" style="margin-left:0px;max-height:100px;border-top:solid thin #ccc;bottom:0;width:100%;position:fixed;z-index:900;padding:2px 0 2px 1px">
+
+        <button class="btn btn-primary btn-next" type="button" id="new" onclick="fNew()">
+            <i class="ace-icon fa fa-refresh" aria-hidden="true"></i>
+            New
+        </button>
+        <button class="btn btn-info btn-next" type="button" id="search">
+            <i class="ace-icon fa fa-search" aria-hidden="true"></i>
+            Search
+        </button>
+        <button class="btn btn-success btn-next" type="submit" id="save">
+            <i class="ace-icon fa fa-floppy-o" aria-hidden="true"></i>
+            Save
+        </button>
+
+        <button class="btn btn-danger btn-next" type="button" data-last="Finish" id="delete" onclick="fDelete()">
+            <i class="ace-icon fa fa-trash-o"></i>
+            Delete
+        </button>
+    </div>
+}
+
+

@@ -1,0 +1,61 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.26430.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TG.MICROBIZ.WEB", "TG.MICROBIZ.WEB\TG.MICROBIZ.WEB.csproj", "{E50198EB-CEF3-435E-8C86-311B9B7FD188}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TG.MODEL", "TG.MODEL\TG.MODEL.csproj", "{50B3E783-E702-4C36-80FB-5A343499DA28}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TG.DAL", "TG.DAL\TG.DAL.csproj", "{19F955A6-D342-4107-8F24-443E80166610}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TG.MANAGER", "TG.MANAGER\TG.MANAGER.csproj", "{6CDEC5D3-B1F4-4711-BDCA-132F3852FA98}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E50198EB-CEF3-435E-8C86-311B9B7FD188}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E50198EB-CEF3-435E-8C86-311B9B7FD188}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E50198EB-CEF3-435E-8C86-311B9B7FD188}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E50198EB-CEF3-435E-8C86-311B9B7FD188}.Release|Any CPU.Build.0 = Release|Any CPU
+		{50B3E783-E702-4C36-80FB-5A343499DA28}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{50B3E783-E702-4C36-80FB-5A343499DA28}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{50B3E783-E702-4C36-80FB-5A343499DA28}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{50B3E783-E702-4C36-80FB-5A343499DA28}.Release|Any CPU.Build.0 = Release|Any CPU
+		{19F955A6-D342-4107-8F24-443E80166610}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{19F955A6-D342-4107-8F24-443E80166610}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{19F955A6-D342-4107-8F24-443E80166610}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{19F955A6-D342-4107-8F24-443E80166610}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6CDEC5D3-B1F4-4711-BDCA-132F3852FA98}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6CDEC5D3-B1F4-4711-BDCA-132F3852FA98}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6CDEC5D3-B1F4-4711-BDCA-132F3852FA98}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6CDEC5D3-B1F4-4711-BDCA-132F3852FA98}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B2D0EAD4-C408-465D-AD95-98CA54DB5566}
+	EndGlobalSection
+	GlobalSection(TeamFoundationVersionControl) = preSolution
+		SccNumberOfProjects = 5
+		SccEnterpriseProvider = {4CA58AB2-18FA-4F8D-95D4-32DDF27D184C}
+		SccTeamFoundationServer = https://devscraft.visualstudio.com/
+		SccLocalPath0 = .
+		SccProjectUniqueName1 = TG.DAL\\TG.DAL.csproj
+		SccProjectName1 = TG.DAL
+		SccLocalPath1 = TG.DAL
+		SccProjectUniqueName2 = TG.MANAGER\\TG.MANAGER.csproj
+		SccProjectName2 = TG.MANAGER
+		SccLocalPath2 = TG.MANAGER
+		SccProjectUniqueName3 = TG.MICROBIZ.WEB\\TG.MICROBIZ.WEB.csproj
+		SccProjectName3 = TG.MICROBIZ.WEB
+		SccLocalPath3 = TG.MICROBIZ.WEB
+		SccProjectUniqueName4 = TG.MODEL\\TG.MODEL.csproj
+		SccProjectName4 = TG.MODEL
+		SccLocalPath4 = TG.MODEL
+	EndGlobalSection
+EndGlobal

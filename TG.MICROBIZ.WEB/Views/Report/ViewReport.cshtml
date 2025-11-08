@@ -1,0 +1,145 @@
+﻿
+@{
+    ViewBag.Title = "ViewReport";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+@*<link href="~/assets/ReportTreeMenu/skin-win8/ui.easytree.css" rel="stylesheet" />*@
+<link href="~/assets/ReportTreeMenu/skin-xp/ui.easytree.css" rel="stylesheet" />
+@*<link href="~/assets/ReportTreeMenu/skin-win7/ui.easytree.css" rel="stylesheet" />*@
+@*<link href="~/assets/ReportTreeMenu/skin-lion/ui.easytree.css" rel="stylesheet" />*@
+<script src="~/assets/ReportTreeMenu/jquery.easytree.js"></script>
+@*<link href="~/assets/CustomCSS/CSS1.css" rel="stylesheet" />*@
+<script src="~/assets/PageScript/Report/ViewReport.js"></script>
+@*<script src="~/assets/PageScript/Report/CreateReport.js"></script>*@
+<script src="~/assets/PageScript/CommonScript/JQGCommon.js"></script>
+<style type="text/css">
+    span.easytree-active a, span.easytree-active span.easytree-title {
+        background-color: #62A8D1 !important;
+        color: white !important;
+    }
+
+    ul.easytree-container {
+        font-family: tahoma, arial, helvetica;
+        font-size: 10pt;
+        white-space: nowrap;
+        padding: 3px;
+        margin: 0;
+        background-color: white;
+        border: 1px dotted gray;
+        overflow: auto;
+        line-height: 1.5;
+    }
+
+    /*.input-group-addon {
+        padding: 0px 12px;
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 1;
+        color: #555;
+        text-align: center;
+        background-color: #eee;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+    }
+
+    .ace {
+        z-index: -100 !important;
+        width: 1px !important;
+        height: 1px !important;
+        clip: rect(1px,1px,1px,1px);
+        position: absolute;
+    }
+
+    .btn {
+        color: #FFF !important;
+        text-shadow: 0 -1px 0 rgba(0,0,0,.25);
+        background-image: none !important;
+        border: 0px solid #FFF;
+        border-radius: 0;
+        box-shadow: none !important;
+        -webkit-transition: background-color .15s,border-color .15s,opacity .15s;
+        -o-transition: background-color .15s,border-color .15s,opacity .15s;
+        transition: background-color .15s,border-color .15s,opacity .15s;
+        vertical-align: middle;
+        margin: 0;
+        position: relative;
+    }*/
+
+    form {
+        display: block;
+    }
+
+    .modal-dialog {
+        width: 30%;
+        height: 60%;
+        margin: 30px auto;
+    }
+</style>
+<div class="widget-header widget-header-blue widget-header-flat">
+    <h6 class="widget-title lighter">@ViewBag.Title</h6>
+</div>
+
+<div class="col-lg-12 col-md-12 col-sm-12">
+    <div class="widget-body">
+        <div class="widget-main">
+            <div id="fuelux-wizard-container" class="no-steps-container">
+                <div class="step-content pos-rel">
+                    <div class="step-pane active" data-step="1">
+                        <div id="demo_menu" class="col-lg-3 col-md-3">
+
+                        </div>
+                        <div class="col-lg-9 col-md-9" style="height:250px">
+                            <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                                <div class="form-horizontal">
+
+
+                                </div>
+                            </div>
+
+                            <div class="col-lg-12 col-md-12 col-sm-12" style="margin-left: 0px; height: 100%;">
+                                <div class="widget-body">
+                                    <div class="widget-main">
+                                        <div id="fuelux-wizard-container" class="no-steps-container">
+                                            <div class="step-content pos-rel">
+                                                <div class="step-pane active" data-step="1">
+
+                                                    <table id="JQReportParam"></table>
+                                                    <div id="JQReportpager"></div>
+
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div><!-- /.widget-main -->
+                                </div><!-- /.widget-body widget-box -->
+                            </div>
+                            <hr />
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div><!-- /.widget-main -->
+    </div><!-- /.widget-body         widget-box            -->
+</div>
+
+@using (Html.BeginForm())
+{
+    <input type="hidden" id="ReportPath" name="ReportPath" />
+    <div class="" style="margin-left:0px;max-height:100px;border-top:solid thin #ccc;bottom:0;width:100%;position:fixed;z-index:900;padding:2px 0 2px 1px">
+
+        @*<button class="btn btn-primary btn-next" type="button" id="new" onclick="fNew()">
+                <i class="ace-icon fa fa-refresh" aria-hidden="true"></i>
+                New
+            </button>*@
+        <button class="btn btn-danger" type="button" id="PDF">
+            <i class="ace-icon fa fa-file-pdf-o" aria-hidden="true"></i>
+            Preview PDF
+        </button>
+        <button class="btn btn-primary" type="submit" id="Prev">
+            <i class="ace-icon fa fa-file" aria-hidden="true"></i>
+            Preview Report
+        </button>
+    </div>
+}
+

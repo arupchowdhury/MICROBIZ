@@ -1,0 +1,74 @@
+﻿@{
+    ViewBag.Title = "Trial Balance";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<link href="~/assets/CustomCSS/CSS1.css" rel="stylesheet" />
+<script src="~/assets/PageScript/Financial/TrialBalance.js"></script>
+
+<div class="widget-header widget-header-blue widget-header-flat">
+    <h6 class="widget-title lighter">@ViewBag.Title</h6>
+</div>
+
+@using (Html.BeginForm(null, null, FormMethod.Post, new { id = "myForm" }))
+{
+    <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+        <div class="col-lg-12 col-md-12 col-sm-12">
+            <div class="widget-body">
+                <div class="widget-main">
+                    <div id="fuelux-wizard-container" class="no-steps-container">
+                        <div class="step-content pos-rel">
+                            <div class="step-pane active" data-step="1" style="min-height:100px">
+                                <fieldset>
+                                    <legend>Posting Date</legend>
+                                    <div class="form-horizontal col-lg-4 col-md-4 col-sm-12 col-xs-12 offset-lg-4 offset-md-4">
+
+                                        @Html.AntiForgeryToken()
+                                        @Html.ValidationSummary(true)
+
+                                        <div class="form-group">
+                                            <label for="inputError" class="col-lg-4 col-md-4 col-xs-12 col-sm-12 control-label no-padding-right">
+                                                Posting Form
+                                            </label>
+
+                                            <div class="col-lg-8 col-md-8 col-xs-12 col-sm-12">
+                                                <span class="block input-icon input-icon-right">
+                                                    <input type="text" class="width-100 form-control  date-picker" id="PostingForm" name="PostingForm" title="dd/mm/yyyy" />
+                                                </span>
+                                            </div>
+                                        </div>
+
+                                        <div class="form-group">
+                                            <label for="inputError" class="col-lg-4 col-md-4 col-xs-12 col-sm-12 control-label no-padding-right">
+                                                Posting To
+                                            </label>
+
+                                            <div class="col-lg-8 col-md-8 col-xs-12 col-sm-12">
+                                                <span class="block input-icon input-icon-right">
+                                                    <input type="text" class="width-100 form-control  date-picker" data-date-format="dd/mm/yyyy" id="PostingTo" name="PostingTo" required pattern="[0-9]{4}-[0-9]{2}-[0-9]{2}" />
+                                                </span>
+                                            </div>
+                                        </div>
+
+
+                                    </div>
+                                </fieldset>
+                            </div>
+                        </div>
+                    </div>
+
+
+                </div><!-- /.widget-main -->
+            </div><!-- /.widget-body         widget-box            -->
+        </div>
+    </div>
+
+    <div class="" style="margin-left:0px;max-height:100px;border-top:solid thin #ccc;bottom:0;width:100%;position:fixed;z-index:900;padding:2px 0 2px 1px">
+
+        <button class="btn btn-primary btn-next" type="button" id="preview">
+            <i class="ace-icon fa fa-refresh" aria-hidden="true"></i>
+            Preview
+        </button>
+    </div>
+}
+
